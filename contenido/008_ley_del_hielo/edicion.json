@@ -1,0 +1,88 @@
+{
+  "voz": "assets/voz.mp3",
+  "musica": "../../audio/musica/calma_suave.mp3",
+  "volumen_musica_db": -18,
+  "correcciones": {
+    "9": "qué",
+    "48": "lastima",
+    "58": "\"Necesito",
+    "62": "hablamos\""
+  },
+  "resaltar": [
+    "hablarte",
+    "hielo",
+    "explotar",
+    "calmarse",
+    "castigar",
+    "culpable",
+    "pausa",
+    "sana",
+    "silencio",
+    "terapia"
+  ],
+  "firma": "",
+  "titulo_estilo": "limpio",
+  "titulo_margen": 330,
+  "subs_margen": 470,
+  "subir_px": 0,
+  "secciones": [
+    {
+      "id": "A",
+      "inicio": 0.0,
+      "clip": "assets/A.mp4",
+      "desde": 0.0,
+      "titulo": "¿Te aplican la ley del hielo?",
+      "ajustar": 1.0,
+      "subir_fondo": 60,
+      "fondo_desenfocado": true,
+      "recorte": [
+        250,
+        136,
+        778,
+        488
+      ]
+    },
+    {
+      "id": "B",
+      "inicio": 11.6,
+      "clip": "assets/B.mp4",
+      "desde": 0.0,
+      "titulo": "Cuando se usa para castigar",
+      "ajustar": 1.0,
+      "subir_fondo": 60,
+      "fondo_desenfocado": true,
+      "recorte": [
+        250,
+        136,
+        778,
+        488
+      ]
+    },
+    {
+      "id": "C",
+      "inicio": 23.7,
+      "clip": "assets/C.mp4",
+      "desde": 0.0,
+      "titulo": "Hablarlo ayuda",
+      "ajustar": 1.0,
+      "subir_fondo": 60,
+      "fondo_desenfocado": true,
+      "recorte": [
+        250,
+        136,
+        778,
+        488
+      ]
+    }
+  ],
+  "titulos_extra": [
+    {
+      "inicio": 6.6,
+      "titulo": "A veces es una pausa"
+    },
+    {
+      "inicio": 18.0,
+      "titulo": "\"Necesito un rato, luego hablamos\""
+    }
+  ]
+}
