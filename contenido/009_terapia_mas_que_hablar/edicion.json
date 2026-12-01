@@ -1,0 +1,67 @@
+{
+  "voz": "assets/voz.mp3",
+  "musica": "../../audio/musica/calm_piano_drift.mp3",
+  "volumen_musica_db": -18,
+  "correcciones": {},
+  "resaltar": [
+    "terapia",
+    "hablar",
+    "inicio",
+    "emociones",
+    "patrones",
+    "creencias",
+    "recursos",
+    "herramientas",
+    "diferente",
+    "calma"
+  ],
+  "firma": "",
+  "titulo_estilo": "limpio",
+  "titulo_margen": 330,
+  "subs_margen": 470,
+  "subir_px": 0,
+  "secciones": [
+    {
+      "id": "A",
+      "inicio": 0.0,
+      "clip": "assets/A.mp4",
+      "desde": 0.0,
+      "titulo": "¿Terapia es solo hablar?",
+      "ajustar": 1.0,
+      "subir_fondo": 60,
+      "fondo_desenfocado": true,
+      "recorte": [
+        250,
+        136,
+        778,
+        488
+      ]
+    },
+    {
+      "id": "B",
+      "inicio": 13.4,
+      "clip": "assets/B.mp4",
+      "desde": 0.0,
+      "titulo": "También descubres tus recursos",
+      "ajustar": 1.0,
+      "subir_fondo": 60,
+      "fondo_desenfocado": true,
+      "recorte": [
+        250,
+        136,
+        778,
+        488
+      ]
+    }
+  ],
+  "titulos_extra": [
+    {
+      "inicio": 3.7,
+      "titulo": "Hablar es el inicio"
+    },
+    {
+      "inicio": 18.1,
+      "titulo": "Te llevas herramientas"
+    }
+  ]
+}
