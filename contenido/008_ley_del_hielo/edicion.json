@@ -27,28 +27,12 @@
   "subir_px": 0,
   "secciones": [
     {
-      "id": "AB",
-      "inicio": 0.0,
-      "clip": "assets/AB.mp4",
-      "desde": 0.0,
-      "velocidad": 1.19,
-      "titulo": "¿Te aplican la ley del hielo?",
-      "ajustar": 1.0,
-      "subir_fondo": 60,
-      "fondo_desenfocado": true,
-      "recorte": [
-        250,
-        136,
-        778,
-        488
-      ]
-    },
-    {
       "id": "C",
-      "inicio": 23.7,
+      "inicio": 0.0,
       "clip": "assets/C.mp4",
       "desde": 0.0,
-      "titulo": "Hablarlo ayuda",
+      "velocidad": 1.0,
+      "titulo": "¿Te aplican la ley del hielo?",
       "ajustar": 1.0,
       "subir_fondo": 60,
       "fondo_desenfocado": true,
@@ -72,6 +56,10 @@
     {
       "inicio": 18.0,
       "titulo": "\"Necesito un rato, luego hablamos\""
+    },
+    {
+      "inicio": 26.6,
+      "titulo": "Hablarlo ayuda"
     }
   ]
 }

@@ -286,3 +286,54 @@ Contenido de divulgación. No sustituye una consulta profesional.
 
 #dormir #insomnio #psicologia #saludmental #psicologiamexico
 ```
+
+---
+
+# 008 · La ley del hielo: ¿pausa o castigo? (32 s)
+
+## YouTube
+**Título:** La ley del hielo: ¿pausa sana o castigo? 🧊 #Shorts
+**Descripción:**
+```
+¿Tu pareja deja de hablarte… y ni siquiera sabes qué hiciste? 🧊
+
+A veces el silencio es una forma de no explotar: la persona necesita tiempo para calmarse. Pero cuando se usa para castigar, para que el otro adivine y se sienta culpable, lastima.
+
+La diferencia está en cómo se dice:
+✅ "Necesito un rato, luego hablamos" → pausa sana
+❌ Silencio sin fecha de regreso → castigo
+
+Si les cuesta salir de ese ciclo, hablarlo en terapia de pareja ayuda.
+
+Contenido de divulgación. No sustituye una consulta profesional.
+
+¿Buscan terapia de pareja? Encuentra psicólogos verificados en agendapsi.mx
+
+#leydelhielo #pareja #relaciones #terapiadepareja #psicologiamexico
+```
+**Comentario fijado:** ¿Tú pides tiempo o aplicas el silencio? 👇
+
+## TikTok
+```
+La ley del hielo: ¿pausa sana o castigo? 🧊 "Necesito un rato, luego hablamos" es una pausa. El silencio sin fecha de regreso, no. Etiqueta a tu pareja 👀
+#leydelhielo #pareja #relaciones #terapiadepareja #psicologiamexico
+```
+
+## Instagram
+```
+¿Tu pareja deja de hablarte… y ni siquiera sabes qué hiciste? 🧊
+
+A veces es una pausa para no explotar. Pero cuando se usa para castigar, lastima.
+
+✅ "Necesito un rato, luego hablamos" → pausa sana
+❌ Silencio sin fecha de regreso → castigo
+
+Si les cuesta salir de ese ciclo, hablarlo en terapia de pareja ayuda. 🤍
+
+📌 Guárdalo y compártelo con tu pareja.
+
+Contenido de divulgación. No sustituye una consulta profesional.
+👉 Psicólogos verificados: link en la bio
+
+#leydelhielo #pareja #relaciones #terapiadepareja #psicologiamexico
+```
