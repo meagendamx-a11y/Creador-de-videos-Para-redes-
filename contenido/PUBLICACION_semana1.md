@@ -337,3 +337,55 @@ Contenido de divulgación. No sustituye una consulta profesional.
 
 #leydelhielo #pareja #relaciones #terapiadepareja #psicologiamexico
 ```
+
+---
+
+# 009 · Ir a terapia es más que hablar (27 s)
+
+## YouTube
+**Título:** Ir a terapia es más que hablar 🧠💬 #Shorts
+**Descripción:**
+```
+¿Crees que ir a terapia es solo sentarte a hablar de tus problemas? 🧠💬
+
+Hablar es el inicio. En terapia también:
+🔍 entiendes de dónde vienen tus emociones
+🔁 reconoces patrones que se repiten
+💭 cuestionas creencias que ya no te sirven
+✨ descubres tus recursos, lo que ya haces bien
+
+Al final, te llevas herramientas para tu día a día. Cada proceso es diferente, y vale la pena elegir con calma con quién hacerlo.
+
+Contenido de divulgación. No sustituye una consulta profesional.
+
+¿Quieres empezar? Encuentra psicólogos verificados en agendapsi.mx
+
+#terapia #psicologia #saludmental #irapsicologo #psicologiamexico
+```
+**Comentario fijado:** ¿Qué te gustaría trabajar en terapia? 👇
+
+## TikTok
+```
+Ir a terapia es más que hablar 🧠💬 Entiendes tus emociones, reconoces patrones y te llevas herramientas para tu día a día. Psicólogos verificados: link en el perfil.
+#terapia #psicologia #saludmental #irapsicologo #psicologiamexico
+```
+
+## Instagram
+```
+¿Crees que ir a terapia es solo hablar de tus problemas? 🧠💬
+
+Hablar es el inicio. En terapia también:
+🔍 entiendes de dónde vienen tus emociones
+🔁 reconoces patrones que se repiten
+💭 cuestionas creencias que ya no te sirven
+✨ descubres lo que ya haces bien
+
+Y te llevas herramientas para tu día a día. 🤍
+
+📌 Guárdalo para cuando decidas empezar.
+
+Contenido de divulgación. No sustituye una consulta profesional.
+👉 Psicólogos verificados: link en la bio
+
+#terapia #psicologia #saludmental #irapsicologo #psicologiamexico
+```

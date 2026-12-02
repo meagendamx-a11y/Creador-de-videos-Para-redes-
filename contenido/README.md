@@ -13,7 +13,7 @@ Para editar: `python3 produccion/editar.py contenido/<carpeta>/edicion.json`
 | 006 | ¿Por qué te falta el aire cuando estás nervioso? | 33 s | ✅ | ✅ (A, B, C) | ✅ |
 | 007 | TDAH en adultos: lo que se confunde con flojera | ~30 s | ✅ El fundador lo tiene | ⏳ (prompts listos) | ⏳ |
 | 008 | La ley del hielo: pausa o castigo (con La Observadora) | 32 s | ✅ | ✅ (una toma de 30 s) | ✅ |
-| 009 | Ir a terapia es más que hablar | ~30 s | ⏳ | ⏳ | ⏳ |
+| 009 | Ir a terapia es más que hablar | 27 s | ✅ | ✅ (una toma de 20 s) | ✅ |
 | 010 | ¿Qué es un enfoque terapéutico? | ~45 s | ⏳ | ⏳ | ⏳ |
 | 011 | Ansiedad: técnica 5-4-3-2-1 | 18 s | ✅ | ✅ (1 clip, sincronizado por acción) | ✅ |
 | 012 | Para quien se exige demasiado | 12 s | ✅ | ✅ | ✅ |
