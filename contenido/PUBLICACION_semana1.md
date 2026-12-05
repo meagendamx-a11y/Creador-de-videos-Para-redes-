@@ -389,3 +389,54 @@ Contenido de divulgación. No sustituye una consulta profesional.
 
 #terapia #psicologia #saludmental #irapsicologo #psicologiamexico
 ```
+
+---
+
+# 010 · ¿Qué es un enfoque terapéutico? (23 s)
+
+## YouTube
+**Título:** No todas las terapias son iguales: ¿qué es un enfoque terapéutico? 🚪 #Shorts
+**Descripción:**
+```
+¿Sabías que no todas las terapias son iguales? 🚪
+
+Cada psicólogo trabaja con un enfoque: su forma de entender lo que te pasa. Por ejemplo:
+💭 Cognitivo-conductual: trabaja con tus pensamientos
+📖 Psicoanálisis: con tu historia
+🔗 Sistémica: con tus relaciones
+
+Pregúntale a tu psicólogo: "¿Desde qué enfoque trabajas?" Y elige a alguien con quien te sientas escuchado y seguro. 🤍
+
+Contenido de divulgación. No sustituye una consulta profesional.
+
+En agendapsi.mx puedes ver el enfoque de cada psicólogo verificado antes de contactarlo.
+
+#terapia #psicologia #enfoqueterapeutico #saludmental #psicologiamexico
+```
+**Comentario fijado:** ¿Conocías los enfoques? ¿Con cuál te identificas? 👇
+
+## TikTok
+```
+No todas las terapias son iguales 🚪 Cognitivo-conductual = pensamientos · Psicoanálisis = historia · Sistémica = relaciones. Pregúntale a tu psicólogo: "¿desde qué enfoque trabajas?" 👇
+#terapia #psicologia #enfoqueterapeutico #saludmental #psicologiamexico
+```
+
+## Instagram
+```
+¿Sabías que no todas las terapias son iguales? 🚪
+
+Cada psicólogo trabaja con un enfoque: su forma de entender lo que te pasa.
+
+💭 Cognitivo-conductual → tus pensamientos
+📖 Psicoanálisis → tu historia
+🔗 Sistémica → tus relaciones
+
+Pregunta: "¿Desde qué enfoque trabajas?" y elige a alguien con quien te sientas escuchado y seguro. 🤍
+
+📌 Guárdalo para cuando busques psicólogo.
+
+Contenido de divulgación. No sustituye una consulta profesional.
+👉 Psicólogos verificados: link en la bio
+
+#terapia #psicologia #enfoqueterapeutico #saludmental #psicologiamexico
+```

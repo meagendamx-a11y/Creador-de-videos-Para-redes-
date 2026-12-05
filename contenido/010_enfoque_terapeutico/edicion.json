@@ -20,41 +20,40 @@
     "seguro"
   ],
   "firma": "",
-  "titulo_estilo": "limpio",
+  "titulo_estilo": "caja",
   "titulo_margen": 330,
   "subs_margen": 470,
-  "subir_px": 0,
+  "subir_px": 540,
   "secciones": [
     {
-      "id": "A",
+      "id": "fija_inicio",
       "inicio": 0.0,
       "clip": "assets/A.mp4",
-      "desde": 0.0,
-      "velocidad": 1.0,
-      "titulo": "No todas las terapias son iguales",
-      "ajustar": 1.0,
-      "subir_fondo": 60,
-      "fondo_desenfocado": true,
-      "recorte": [
-        250,
-        136,
-        778,
-        488
-      ]
+      "desde": 1.4,
+      "velocidad": 15,
+      "titulo": "No todas las terapias son iguales"
+    },
+    {
+      "id": "clip",
+      "inicio": 3.3,
+      "clip": "assets/A.mp4",
+      "desde": 1.5,
+      "velocidad": 1.15,
+      "titulo": "Cada psicólogo tiene un enfoque"
+    },
+    {
+      "id": "fija_final",
+      "inicio": 16.1,
+      "clip": "assets/A.mp4",
+      "desde": 9.9,
+      "velocidad": 20,
+      "titulo": "¿Desde qué enfoque trabajas?"
     }
   ],
   "titulos_extra": [
     {
-      "inicio": 3.3,
-      "titulo": "Cada psicólogo tiene un enfoque"
-    },
-    {
       "inicio": 8.0,
       "titulo": "Pensamientos · Historia · Relaciones"
-    },
-    {
-      "inicio": 16.1,
-      "titulo": "¿Desde qué enfoque trabajas?"
     }
   ]
 }

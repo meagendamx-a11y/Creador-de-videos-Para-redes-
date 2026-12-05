@@ -14,7 +14,7 @@ Para editar: `python3 produccion/editar.py contenido/<carpeta>/edicion.json`
 | 007 | TDAH en adultos: lo que se confunde con flojera | ~30 s | ✅ El fundador lo tiene | ⏳ (prompts listos) | ⏳ |
 | 008 | La ley del hielo: pausa o castigo (con La Observadora) | 32 s | ✅ | ✅ (una toma de 30 s) | ✅ |
 | 009 | Ir a terapia es más que hablar | 27 s | ✅ | ✅ (una toma de 20 s) | ✅ |
-| 010 | ¿Qué es un enfoque terapéutico? | ~22–25 s | ⏳ | ⏳ | ⏳ |
+| 010 | ¿Qué es un enfoque terapéutico? | 23 s | ✅ | ✅ (vertical nativo, inicio y final en fijo) | ✅ |
 | 011 | Ansiedad: técnica 5-4-3-2-1 | 18 s | ✅ | ✅ (1 clip, sincronizado por acción) | ✅ |
 | 012 | Para quien se exige demasiado | 12 s | ✅ | ✅ | ✅ |
 | 013 | Las personas que necesitan ruido para dormir | 14 s | ✅ | ✅ | ✅ |
