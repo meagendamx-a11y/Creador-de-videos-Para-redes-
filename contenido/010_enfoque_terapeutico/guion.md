@@ -2,7 +2,7 @@
 
 | Campo | Valor |
 |---|---|
-| Formato | Video de **~15 s** (versión 5, corta; antes 45–50 s: versión 4: no todas las terapias son iguales → medicina/especialidades → rama vs. enfoque → 3 ejemplos → cómo elegir) · Shorts / Reels / TikTok |
+| Formato | Video de **~22–25 s** (versión 6, intermedia; antes 45–50 s: versión 4: no todas las terapias son iguales → medicina/especialidades → rama vs. enfoque → 3 ejemplos → cómo elegir) · Shorts / Reels / TikTok |
 | Por qué | Muchos pacientes no entienden qué significa que un psicólogo "trabaja con un enfoque". "Cómo elegir psicólogo" y el tipo de terapia son dudas frecuentes (informes 03 y 04). Conecta con los perfiles de Agenda PSI, que muestran el enfoque de cada profesional |
 | Base | Enfoque = modelo teórico para entender emociones, pensamientos y conducta, más las herramientas de intervención. Analogía de la medicina y sus especialidades. Ejemplo: TCC, de los enfoques con más respaldo científico. Cómo elegir: identificar el motivo de consulta, preguntar al profesional desde qué enfoque trabaja y cómo puede ayudar, y priorizar sentirse escuchado, seguro y respetado (la alianza terapéutica es un predictor consistente de resultados). Referencia de inspiración: carrusel "Enfoque terapéutico" (TCC/DBT/ACT) compartido por el fundador; el texto es propio |
 | Ejemplos | Cognitivo-conductual (pensamiento → emoción → conducta), psicoanálisis (historia y procesos no conscientes), sistémica (el problema dentro de las relaciones y sistemas: familia, pareja). Rama = área de aplicación (clínica, educativa, laboral/organizacional); enfoque = modelo de intervención. El revisor debe validar |
@@ -13,9 +13,9 @@
 ```
 [curious] ¿Sabías que no todas las terapias son iguales?
 
-[calm] Cada psicólogo trabaja con un enfoque: una forma distinta de entender lo que te pasa y de ayudarte.
+[calm] Cada psicólogo trabaja con un enfoque: su forma de entender lo que te pasa. Por ejemplo, la cognitivo-conductual trabaja con tus pensamientos… el psicoanálisis, con tu historia… y la sistémica, con tus relaciones.
 
-[warmly] Pregúntale: "¿desde qué enfoque trabajas?"… y elige a alguien con quien te sientas seguro.
+[warmly] Pregúntale: "¿desde qué enfoque trabajas?"… y elige a alguien con quien te sientas escuchado y seguro.
 ```
 
 ## Ideas derivadas
