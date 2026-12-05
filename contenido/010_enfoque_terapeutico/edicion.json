@@ -1,0 +1,60 @@
+{
+  "voz": "assets/voz.mp3",
+  "musica": "../../audio/musica/calm_piano_drift.mp3",
+  "volumen_musica_db": -18,
+  "correcciones": {
+    "43": "\"¿Desde",
+    "44": "qué",
+    "46": "trabajas?\"",
+    "25": "cognitivo-conductual",
+    "26": ""
+  },
+  "resaltar": [
+    "terapias",
+    "iguales",
+    "enfoque",
+    "pensamientos",
+    "historia",
+    "relaciones",
+    "escuchado",
+    "seguro"
+  ],
+  "firma": "",
+  "titulo_estilo": "limpio",
+  "titulo_margen": 330,
+  "subs_margen": 470,
+  "subir_px": 0,
+  "secciones": [
+    {
+      "id": "A",
+      "inicio": 0.0,
+      "clip": "assets/A.mp4",
+      "desde": 0.0,
+      "velocidad": 1.0,
+      "titulo": "No todas las terapias son iguales",
+      "ajustar": 1.0,
+      "subir_fondo": 60,
+      "fondo_desenfocado": true,
+      "recorte": [
+        250,
+        136,
+        778,
+        488
+      ]
+    }
+  ],
+  "titulos_extra": [
+    {
+      "inicio": 3.3,
+      "titulo": "Cada psicólogo tiene un enfoque"
+    },
+    {
+      "inicio": 8.0,
+      "titulo": "Pensamientos · Historia · Relaciones"
+    },
+    {
+      "inicio": 16.1,
+      "titulo": "¿Desde qué enfoque trabajas?"
+    }
+  ]
+}
