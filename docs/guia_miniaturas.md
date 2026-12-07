@@ -32,3 +32,4 @@ Cada video guarda sus imágenes en `contenido/NNN_tema/publicacion/`:
 | 013 | — | ✅ |
 | 008 | — | ✅ |
 | 009 | — | ✅ |
+| 010 | — | ✅ |
