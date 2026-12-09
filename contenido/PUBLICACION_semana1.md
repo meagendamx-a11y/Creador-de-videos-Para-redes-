@@ -440,3 +440,57 @@ Contenido de divulgación. No sustituye una consulta profesional.
 
 #terapia #psicologia #enfoqueterapeutico #saludmental #psicologiamexico
 ```
+
+---
+
+# 014 · Apego en una discusión (20 s)
+
+## YouTube
+**Título:** En una pelea, ¿quieres hablarlo ya o necesitas irte un rato? 💬 #Shorts
+**Descripción:**
+```
+En una pelea, uno quiere hablarlo YA… y el otro necesita irse un rato. 💬
+
+😟 Quien persigue siente que, si el otro se va, lo pierde.
+🌩️ Quien se aleja siente que, si se queda, va a explotar.
+
+Los dos buscan lo mismo: sentirse a salvo. 🤍
+
+Prueben una pausa con hora de regreso:
+"Necesito veinte minutos… y luego regreso a hablar."
+
+Si las discusiones se repiten y sienten que no salen del mismo ciclo, la terapia de pareja o individual puede ayudar.
+
+Contenido de divulgación. No sustituye una consulta profesional.
+
+Psicólogos verificados en agendapsi.mx
+
+#pareja #apegoansioso #relaciones #psicologia #saludmental
+```
+**Comentario fijado:** En una discusión, ¿tú eres de hablarlo ya o de irte un rato? 👇
+
+## TikTok
+```
+¿Hablarlo ya o irte un rato? 💬 Quien persigue teme perder al otro; quien se aleja teme explotar. Los dos buscan sentirse a salvo. Prueben: "Necesito 20 minutos… y regreso a hablar." ¿Tú cuál eres? 👇
+#apegoansioso #pareja #relaciones #psicologia #saludmental #parati
+```
+
+## Instagram
+```
+En una pelea, uno quiere hablarlo YA… y el otro necesita irse un rato. 💬
+
+😟 Quien persigue siente que, si el otro se va, lo pierde.
+🌩️ Quien se aleja siente que, si se queda, va a explotar.
+
+Los dos buscan lo mismo: sentirse a salvo. 🤍
+
+Prueben una pausa con hora de regreso:
+"Necesito veinte minutos… y luego regreso a hablar."
+
+📌 Guárdalo y compártelo con tu pareja.
+
+Contenido de divulgación. No sustituye una consulta profesional.
+👉 Psicólogos verificados: link en la bio
+
+#apegoansioso #pareja #relaciones #psicologia #saludmental
+```
