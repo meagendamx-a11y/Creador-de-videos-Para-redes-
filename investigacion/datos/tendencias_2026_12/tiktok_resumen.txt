@@ -1,0 +1,80 @@
+videos: 120
+
+## TOP 30 por vistas (45 días)
+  7500000 | seg 71 | guard+comp 5.0% | #apegoansioso | @psicologo_nicolassalcedo (173800) | 'Él necesita hablarlo ya. Ella necesita irse un rato. Y los dos tienen el mismo miedo.\nEl apego ansioso se calm'
+  7100000 | seg 24 | guard+comp 2.5% | #psicologia | @javierbotia.oficial (1200000) | '¿Cómo saber si estás discutiendo con alguien incapaz de razonar?\nSígueme si no quieres perderte contenido excl'
+  6400000 | seg 56 | guard+comp 2.4% | #psicologo | @conociendomentes (17600) | 'Que bonito 🥺❤️\u200d🩹\n\n#psicologia #terapia #saludmental #jaimelorente '
+  6300000 | seg 58 | guard+comp 1.3% | #ansiedad | @pasivamente_ (63200) | '💙 Tener un ataque de ansiedad no es solo “estar nervioso”. Es aterrador, pero quiero que sepas que no estás so'
+  5800000 | seg 49 | guard+comp 1.9% | #psicologo | @.fullmotivazione (292200) | 'CREPET: "La PASSIONE è qualcosa di INCONTROLLABILE. Non sai dove va a finire."🔥#motivazione #ispirazione #disc'
+  5000000 | seg 40 | guard+comp 2.4% | #psicologia | @alealvarezpsi (4600000) | 'Guarda esta reflexión para cuidar tu SALUD MENTAL #frasesmotivadoras #psicologia #parati #creatorsearchinsight'
+  5000000 | seg 40 | guard+comp 2.4% | #saludmental | @alealvarezpsi (4600000) | 'Guarda esta reflexión para cuidar tu SALUD MENTAL #frasesmotivadoras #psicologia #parati #creatorsearchinsight'
+  4700000 | seg 99 | guard+comp 3.9% | #psicologia | @psicologo_nicolassalcedo (173800) | 'Según la psicología, las personas que se callan cuando algo les duele suelen estar usando un mecanismo de defe'
+  4700000 | seg 352 | guard+comp 3.9% | #saludmental | @gabrielmentalcoach (1400000) | 'Si estás triste. Escúchame. #tristeza #esperanza #viral #parati #saludmental '
+  4700000 | seg 37 | guard+comp 2.4% | #ansiedad | @elva.arenas.434 (15400) | '#🥀 #😞 #fyp ❤️\u200d🩹'
+  4500000 | seg 14 | guard+comp 1.9% | #sobrepensar | @gatopan_mazapan (2557) | '"Overthinker"\nMini animación que hice para mostrar el mal hábito de pensar demasiado, y los sentimientos asoci'
+  4300000 | seg 46 | guard+comp 1.7% | #psicologo | @motivadxs (86000) | '¿Siempre estás estresado? Tus niveles de estrés. Marian Rojas #marianrojasestape #estres #psicologia'
+  4000000 | seg 5 | guard+comp 1.9% | #sobrepensar | @unknown52603 (730) | 'Overthinking \n#fyp #overthinking #livephoto '
+  4000000 | seg 65 | guard+comp 1.7% | #ansiedad | @despuesdeansiedad (159400) | 'Para ti, que es  lo más difícil de tener ansiedad?\n#ansiedad #saludmental #ataquedepanico '
+  3800000 | seg 59 | guard+comp 0.9% | #ansiedad | @ansiedad.adios (74900) | 'Un ataque de ansiedad puede llegar sin avisar y sentirse como si todo se rompiera dentro de ti. 💔\n\nPero no est'
+  3100000 | seg 10 | guard+comp 2.7% | #depresion | @ventacc2156 (1649) | '#depression #sad #relatable #repost #goviral '
+  3000000 | seg 9 | guard+comp 3.8% | #terapia | @bushguys (60200) | 'This time therapy actually helped 😌😂 #dc #fyp #funy #therapy #view'
+  2900000 | seg 13 | guard+comp 1.2% | #autoestima | @geovannaspider (71000) | '#mulher #motivacao #autoestima #forca #amorproprio #bosswoman #seame #CapCut #viral #trend #empreendedorismofe'
+  2800000 | seg 67 | guard+comp 5.4% | #psicologo | @psicologo_nicolassalcedo (173800) | 'Nadie es fácil de llevar todo el tiempo. Tampoco tú.\nNo se trata de encontrar a la persona perfecta, sino a al'
+  2700000 | seg 104 | guard+comp 2.5% | #autoestima | @alineindica123 (1200000) | '#CapCut #baixaautoestima \n#amorproprioetudo #seame\n#psicologiapositiva  #deuséamor \n#saudeemocional #problemas'
+  2700000 | seg 14 | guard+comp 2.9% | #sobrepensar | @alliguuus (2085) | '#girls #identificarse #sobrepensar #reality #triste #tendencia #paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii #videospa'
+  2700000 | seg 50 | guard+comp 2.6% | #navidadtriste | @user09862897 (10000) | '1 de diciembre #jaywheeler #diciembre #musicatriste #sad #viral '
+  2600000 | seg 10 | guard+comp 2.1% | #sobrepensar | @for_eversteph (381300) | 'y me termino desvelando una noche más por sobrepensar en todo💔 #girls #fypシ #paratii #dormir #🎀 '
+  2400000 | seg 9 | guard+comp 3.4% | #sobrepensar | @cartasquenuncatemande (21100) | '💌 #viral #parati #cartas #frase #indirectas '
+  2200000 | seg 20 | guard+comp 2.4% | #navidadtriste | @__alexa__92 (12000) | 'Sólo quiero un abrazo tuyo mamita ❤️\u200d🩹#triste💔 #un abrazo al cielo#paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii  mamá#'
+  2200000 | seg 48 | guard+comp 0.8% | #ansiedad | @scarlettpomezcoach (15300) | 'La ansiedad no siempre grita.\nA veces llega de noche,\ncuando todo está en silencio.\n\nEl cuerpo en alerta.\nLa m'
+  2200000 | seg 47 | guard+comp 1.6% | #ansiedad | @songz.lyrics2 (25600) | 'ANSIEDAD- Fuerza Regida #anisedad #111xpantia #fuerzaregida #corridostumbados #musica #parati '
+  2000000 | seg 17 | guard+comp 3.1% | #depresion | @thesadstar (61700) | '#mtb #ansiedad #thesadstar #sadstar #depresion '
+  1900000 | seg 73 | guard+comp 2.6% | #psicologia | @psicologo_nicolassalcedo (173800) | 'Quedarte en casa días y días no siempre es descansar.\nA veces es rumiación: la mente dando vueltas al pasado y'
+  1900000 | seg 78 | guard+comp 4.6% | #apegoansioso | @artthurm (118500) | '#eu '
+
+## TOP 15 outliers (vistas/seguidores, >=20k vistas)
+x4000 | 4000000 | @unknown52603 | 'Overthinking \n#fyp #overthinking #livephoto '
+x1880 | 3100000 | @ventacc2156 | '#depression #sad #relatable #repost #goviral '
+x1760 | 4500000 | @gatopan_mazapan | '"Overthinker"\nMini animación que hice para mostrar el mal hábito de pensar demasiado, y los sentimientos asoci'
+x1295 | 2700000 | @alliguuus | '#girls #identificarse #sobrepensar #reality #triste #tendencia #paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii #videospa'
+x1000 | 1000000 | @acosta._62 | '#viral #fyp #xybca '
+x1000 | 1000000 | @babytinker_bell | 'Like why would i wait for anyone or anything to treat me right bc im scared to lose them #fyp #xyzabc #fyppppp'
+x989 | 1400000 | @priv_sarah22 | '#cry #mentalhealth #sad #sadrepost #depresion '
+x913 | 913300 | @unsentmsgss | ':/ #fyp #relationship #relation '
+x815 | 814600 | @7synzzy | '\U0001fae9\U0001fae9#xyzbca #fyp #paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii #foryoupage #solo '
+x727 | 837600 | @d1sgust_me | 'winter depression. \n#moodboard #winter #melancholy #depresion #fyp'
+x610 | 1100000 | @val_isiw | '#parati #fyp #apegoansioso #noflop '
+x594 | 594300 | @user342521483 | 'i’m so lost. #depression #mentalhealthmatters #venting #relatable #depressed '
+x578 | 578300 | @ggggghoooosttt | 'esq no es para tanto, o si?\n#sobrepensar #exagerar '
+x443 | 1200000 | @vxn.aja | '😻 #foryoupagе #foryou #therapy #village'
+x397 | 889700 | @userrr7282827382 | '#fyp #parati #sobrepensar #foryou '
+
+## TOP 12 por % guardados+compartidos (>=10k vistas)
+10.3% | 400500 | '¿Y si nunca entendiste lo que te dijeron? Mismas palabras, dos conversaciones distintas. ¿En quién pensaste al'
+9.4% | 66000 | 'Que tu mayor proyecto en 2027 seas tú misma. ✨\n\n3 reglas para fortalecer tu autoestima, practicar el amor prop'
+9.2% | 176200 | 'Cosas que debes saber antes de empezar Psicología 🧠📕 #psicologia #psicologa #universidad #carrerapsicologia '
+8.8% | 218000 | '#TEXTOROJO ::tan real…\n#?? #enverdadestoybien?\n#tiktok#💔🥀 \n.\n\n.\n\n.\n\n.\n\n.\n\n.\n\n.\n\n.\n\n.\n[ayudame]\n😓🥀💔✨'
+8.8% | 179600 | ''
+6.2% | 1100000 | '#parati #fyp #apegoansioso #noflop '
+5.9% | 886700 | 'Ve lo que nadie ve… y lo paga con ansiedad. ¿Tú también sobrepiensas?\n\n#sobrepensar #manipulacion #psicologia '
+5.9% | 1200000 | 'Haz que la gente te ame aprendiendo a escuchar \n ¿Quieres ganarte la confianza absoluta de alguien, desarmar a'
+5.6% | 616800 | 'POV: daffy è il tuo psicologo. Con @daricozzi_official 😩'
+5.4% | 2800000 | 'Nadie es fácil de llevar todo el tiempo. Tampoco tú.\nNo se trata de encontrar a la persona perfecta, sino a al'
+5.2% | 36700 | 'Успех заключается не в том, чтобы преуспеть во всем \nА в том, чтобы понять свой потенциал, таланты и сильные с'
+5.1% | 871300 | 'No ser la persona favorita de nadie es uno de los sentimientos más difíciles: aprendes a no esperar nada, a no'
+
+## Hashtags co-ocurrentes: [('psicologia', 17), ('fyp', 15), ('viral', 13), ('saludmental', 13), ('parati', 10), ('ansiedad', 10), ('depresion', 9), ('autoestima', 8), ('apegoansioso', 7), ('sad', 6), ('terapia', 6), ('anxiety', 5), ('fypシ', 5), ('paratiiiiiiiiiiiiiiiiiiiiiiiiiiiiiii', 4), ('sobrepensar', 4), ('navidadtriste', 4), ('navidad', 4), ('diciembre', 4), ('tiktok', 4), ('comunicacion', 3), ('frasesmotivadoras', 3), ('amorpropio', 3), ('psicologa', 3), ('foryou', 3), ('mentalhealth', 3), ('depression', 3), ('triste', 3), ('paratii', 3), ('relacionamento', 3), ('creatorsearchinsights', 2), ('reflexionesdevidaprofundas', 2), ('dependenciaemocional', 2), ('curiosidades', 2), ('mentalidad', 2), ('crecimientopersonal', 2), ('amorproprio', 2), ('seame', 2), ('capcut', 2), ('fy', 2), ('frase', 2)]
+
+## Vistas medianas por hashtag:
+ansiedad 12 1650000
+apegoansioso 12 610850
+autoestima 12 459800
+depresion 12 715950
+navidadtriste 12 211250
+psicologia 12 1450000
+psicologo 12 663700
+saludmental 12 688700
+sobrepensar 12 956650
+terapia 12 231050
+
+## duración mediana top30: 46.5
