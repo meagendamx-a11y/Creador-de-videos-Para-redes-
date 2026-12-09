@@ -3,22 +3,46 @@
   "musica": "../../audio/musica/calma_suave.mp3",
   "volumen_musica_db": -18,
   "pausa_inicial": 0.6,
-  "resaltar": ["ya", "rato", "pierde", "explotar", "salvo", "veinte", "minutos", "regreso"],
+  "resaltar": [
+    "ya",
+    "rato",
+    "pierde",
+    "explotar",
+    "salvo",
+    "veinte",
+    "minutos",
+    "regreso"
+  ],
   "firma": "",
   "secciones": [
     {
       "id": "A",
       "inicio": 0.0,
       "desde": 0.0,
+      "velocidad": 1.2,
       "titulo": "¿Hablarlo ya o irte un rato?",
       "clip": "assets/A.mp4"
+    },
+    {
+      "id": "B",
+      "inicio": 11.4,
+      "desde": 5.0,
+      "velocidad": 1.5,
+      "titulo": "Los dos quieren sentirse a salvo",
+      "clip": "assets/B.mp4"
     }
   ],
   "titulos_extra": [
-    {"inicio": 4.4, "titulo": "Los dos tienen miedo"},
-    {"inicio": 11.8, "titulo": "Los dos quieren sentirse a salvo"},
-    {"inicio": 14.8, "titulo": "Una pausa con hora de regreso"}
+    {
+      "inicio": 4.4,
+      "titulo": "Los dos tienen miedo"
+    },
+    {
+      "inicio": 14.8,
+      "titulo": "Una pausa con hora de regreso"
+    }
   ],
   "titulo_estilo": "limpio",
-  "subs_margen": 470
+  "subs_margen": 470,
+  "subir_px": 0
 }
