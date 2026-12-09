@@ -207,15 +207,29 @@ def main(cfg_path):
         tmp = Path(tmp)
         partes = []
         secs = cfg["secciones"]
+        # "fundido": segundos de transición suave entre tomas. Cada tramo (menos el último) se alarga ese tiempo
+        # y se encima con el siguiente, así los cortes siguen cayendo en el mismo "inicio" de cada sección.
+        fundido = float(cfg.get("fundido", 0))
         for i, s in enumerate(secs):
             end = secs[i + 1]["inicio"] if i + 1 < len(secs) else dur
+            extra = fundido if i + 1 < len(secs) else 0
             p = tmp / f"s{i:02d}.mp4"
-            escena(base, s, end - s["inicio"], p, tmp)
+            escena(base, s, end - s["inicio"] + extra, p, tmp)
             partes.append(p)
-        lista = tmp / "lista.txt"
-        lista.write_text("".join(f"file '{p}'\n" for p in partes))
         media = tmp / "media.mp4"
-        run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", str(media)])
+        if fundido > 0 and len(partes) > 1:
+            ins = [a for p in partes for a in ("-i", str(p))]
+            chain, prev = [], "[0:v]"
+            for k in range(1, len(partes)):
+                lbl = f"[x{k}]" if k + 1 < len(partes) else "[v]"
+                chain.append(f"{prev}[{k}:v]xfade=transition=fade:duration={fundido}:offset={secs[k]['inicio']:.3f}{lbl}")
+                prev = lbl
+            run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(chain), "-map", "[v]",
+                 "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", "30", str(media)])
+        else:
+            lista = tmp / "lista.txt"
+            lista.write_text("".join(f"file '{p}'\n" for p in partes))
+            run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", str(media)])
         ass = tmp / "subs.ass"
         construir_ass(cfg, words, dur, ass)
         final = out_dir / f"{base.name}_vertical.mp4"

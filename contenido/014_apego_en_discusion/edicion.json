@@ -25,8 +25,8 @@
     },
     {
       "id": "B",
-      "inicio": 11.4,
-      "desde": 5.0,
+      "inicio": 10.3,
+      "desde": 4.5,
       "velocidad": 1.5,
       "titulo": "Los dos quieren sentirse a salvo",
       "clip": "assets/B.mp4"
@@ -44,5 +44,6 @@
   ],
   "titulo_estilo": "limpio",
   "subs_margen": 470,
-  "subir_px": 0
+  "subir_px": 0,
+  "fundido": 0.4
 }
