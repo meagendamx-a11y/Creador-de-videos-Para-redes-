@@ -3,18 +3,45 @@
   "musica": "../../audio/musica/calm_piano_drift.mp3",
   "volumen_musica_db": -18,
   "pausa_inicial": 0.6,
-  "correcciones": {"6": "dos"},
-  "resaltar": ["dos", "mañana", "dijiste", "distracciones", "problemas", "nada", "papel", "preocupa", "sola", "descansar"],
+  "correcciones": {
+    "6": "dos"
+  },
+  "resaltar": [
+    "dos",
+    "mañana",
+    "dijiste",
+    "distracciones",
+    "problemas",
+    "nada",
+    "papel",
+    "preocupa",
+    "sola",
+    "descansar"
+  ],
   "firma": "",
   "secciones": [
-    {"id": "A", "inicio": 0.0, "desde": 0.0, "velocidad": 1.05, "titulo": "¿Por qué piensas tanto de noche?", "clip": "assets/A.mp4"},
-    {"id": "B", "inicio": 10.4, "desde": 0.0, "velocidad": 1.0, "titulo": "Escríbelo antes de dormir", "clip": "assets/B.mp4"}
+    {
+      "id": "A",
+      "inicio": 0.0,
+      "desde": 0.0,
+      "titulo": "¿Por qué piensas tanto de noche?",
+      "clip": "assets/A.mp4"
+    }
   ],
   "titulos_extra": [
-    {"inicio": 4.4, "titulo": "Sin distracciones, la mente busca problemas"},
-    {"inicio": 15.9, "titulo": "Tu mente puede descansar"}
+    {
+      "inicio": 4.4,
+      "titulo": "Sin distracciones, la mente busca problemas"
+    },
+    {
+      "inicio": 10.9,
+      "titulo": "Escríbelo antes de dormir"
+    },
+    {
+      "inicio": 15.9,
+      "titulo": "Tu mente puede descansar"
+    }
   ],
-  "fundido": 0.4,
   "subir_px": 0,
   "titulo_estilo": "limpio",
   "subs_margen": 470

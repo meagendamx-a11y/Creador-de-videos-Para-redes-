@@ -7,7 +7,7 @@
 | Base | Rumiación nocturna. Escribir las preocupaciones y un siguiente paso concreto antes de dormir ayuda a cerrar pendientes mentales. No patologiza |
 | Personaje | El Observador |
 | Revisión clínica | ⏳ Pendiente (crédito solo en la descripción) |
-| Estado | ✅ Audio grabado (19.2 s) |
+| Estado | ✅ Video terminado (20.6 s) |
 
 ## Texto para ElevenLabs
 ```
@@ -20,6 +20,5 @@
 [warmly] Así tu mente sabe que no se le va a olvidar… y puede descansar.
 ```
 
-## Escena (dos tomas de Gemini, 10 s cada una)
-- **A:** de noche, en la cama, despierto; en las burbujas se repite una conversación y se avergüenza.
-- **B:** se levanta, escribe en una libreta, la deja en el buró, se acuesta y se duerme tranquilo.
+## Escena
+- Una sola toma de 20 s de Gemini: despierto en la cama, burbujas que se acumulan, escribe en la libreta, se duerme.

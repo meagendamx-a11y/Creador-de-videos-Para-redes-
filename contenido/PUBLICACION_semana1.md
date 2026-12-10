@@ -494,3 +494,57 @@ Contenido de divulgación. No sustituye una consulta profesional.
 
 #apegoansioso #pareja #relaciones #psicologia #saludmental
 ```
+
+---
+
+# 015 · Sobrepensar de noche (21 s)
+
+## YouTube
+**Título:** ¿Por qué piensas tanto de noche? 🌙 Haz esto antes de dormir #Shorts
+**Descripción:**
+```
+¿Por qué tu cerebro elige las 2 de la mañana para repasar todo lo que dijiste? 🌙
+
+De noche ya no hay distracciones, y la mente se pone a buscar problemas que resolver… aunque a esa hora no puedas hacer nada.
+
+✍️ Antes de dormir, escribe en un papel:
+1. Lo que te preocupa
+2. Una sola cosa que harás mañana
+
+Así tu mente sabe que no se le va a olvidar… y puede descansar. 🤍
+
+Si el insomnio o los pensamientos no te dejan dormir casi todas las noches, vale la pena hablarlo con un profesional.
+
+Contenido de divulgación. No sustituye una consulta profesional.
+
+Psicólogos verificados en agendapsi.mx
+
+#sobrepensar #insomnio #ansiedad #psicologia #saludmental
+```
+**Comentario fijado:** ¿A qué hora te ataca a ti el sobrepensar? 👇
+
+## TikTok
+```
+¿Por qué piensas tanto de noche? 🌙 Sin distracciones, la mente busca problemas que resolver. Antes de dormir escribe lo que te preocupa + una sola cosa que harás mañana ✍️ ¿A qué hora te ataca a ti? 👇
+#sobrepensar #insomnio #ansiedad #psicologia #saludmental #parati
+```
+
+## Instagram
+```
+¿Por qué tu cerebro elige las 2 de la mañana para repasar todo lo que dijiste? 🌙
+
+De noche ya no hay distracciones, y la mente se pone a buscar problemas que resolver… aunque a esa hora no puedas hacer nada.
+
+✍️ Antes de dormir, escribe:
+1. Lo que te preocupa
+2. Una sola cosa que harás mañana
+
+Así tu mente sabe que no se le va a olvidar… y puede descansar. 🤍
+
+📌 Guárdalo para esta noche.
+
+Contenido de divulgación. No sustituye una consulta profesional.
+👉 Psicólogos verificados: link en la bio
+
+#sobrepensar #insomnio #ansiedad #psicologia #saludmental
+```
