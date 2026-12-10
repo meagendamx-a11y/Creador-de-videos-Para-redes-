@@ -32,11 +32,11 @@
     },
     {
       "id": "B",
-      "inicio": 10.9,
-      "desde": 0.0,
-      "velocidad": 1.15,
+      "inicio": 10.6,
+      "desde": 10.0,
+      "velocidad": 1.1,
       "titulo": "Puedes darle un lugar",
-      "clip": "assets/B.mp4"
+      "clip": "assets/A.mp4"
     }
   ],
   "titulos_extra": [

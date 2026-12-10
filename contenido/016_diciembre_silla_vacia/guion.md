@@ -7,7 +7,7 @@
 | Base | Duelo y tristeza de temporada. Validar sin patologizar, proponer rituales de memoria y dar una señal clara de cuándo pedir ayuda. Protocolo de crisis: Línea de la Vida y 911 |
 | Personaje | El Observador |
 | Revisión clínica | ⏳ Pendiente (crédito solo en la descripción) |
-| Estado | ✅ Audio grabado (23.6 s) |
+| Estado | ✅ Video terminado (25 s) |
 
 ## Texto para ElevenLabs
 ```
@@ -21,4 +21,4 @@
 ```
 
 ## Escena
-Una sola toma de Gemini de 20 s. Ver `prompts_gemini.md`.
+Gemini entregó las dos tomas ya unidas en un clip de 20 s. Se editaron como dos tramos (0–10 s y 10–20 s) con un fundido de 0.4 s.

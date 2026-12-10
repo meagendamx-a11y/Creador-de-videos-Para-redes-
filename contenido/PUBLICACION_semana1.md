@@ -548,3 +548,64 @@ Contenido de divulgación. No sustituye una consulta profesional.
 
 #sobrepensar #insomnio #ansiedad #psicologia #saludmental
 ```
+
+---
+
+# 016 · Diciembre con una silla vacía (25 s) · publicar antes del 20 dic
+
+## YouTube
+**Título:** Si este diciembre te pesa, no eres la única persona 🕯️ #Shorts
+**Descripción:**
+```
+Si este diciembre te pesa más de lo que esperabas, no eres la única persona. 🕯️
+
+Las fiestas traen recuerdos: alguien que ya no está, una familia que cambió… o la presión de tener que estar feliz.
+
+Puedes darle un lugar a quien extrañas:
+🕯️ una vela
+🎶 su canción
+💬 una anécdota en la cena
+
+Y si la tristeza no te deja ni levantarte, pide ayuda. No tienes que pasarlo sola ni solo.
+
+📞 Línea de la Vida: 800 911 2000 (gratis, 24 horas)
+🚨 Emergencias: 911
+
+Contenido de divulgación. No sustituye una consulta profesional.
+
+Psicólogos verificados en agendapsi.mx
+
+#navidad #duelo #diciembre #saludmental #psicologia
+```
+**Comentario fijado:** Si hoy extrañas a alguien, puedes escribir su nombre aquí. 🕯️ Y si necesitas hablar con alguien ahora: Línea de la Vida 800 911 2000 · Emergencias 911.
+
+## TikTok
+```
+Si este diciembre te pesa, no eres la única persona 🕯️ Dale un lugar a quien extrañas: una vela, su canción, una anécdota. Y si la tristeza no te deja ni levantarte, pide ayuda 💙 Línea de la Vida 800 911 2000 · Emergencias 911
+#navidad #duelo #navidadtriste #saludmental #psicologia
+```
+
+## Instagram
+```
+Si este diciembre te pesa más de lo que esperabas, no eres la única persona. 🕯️
+
+Las fiestas traen recuerdos: alguien que ya no está, una familia que cambió… o la presión de tener que estar feliz.
+
+Puedes darle un lugar a quien extrañas:
+🕯️ una vela
+🎶 su canción
+💬 una anécdota en la cena
+
+Y si la tristeza no te deja ni levantarte, pide ayuda.
+📞 Línea de la Vida: 800 911 2000 (gratis, 24 horas)
+🚨 Emergencias: 911
+
+📤 Compártelo con alguien que este año extraña a alguien.
+
+Contenido de divulgación. No sustituye una consulta profesional.
+👉 Psicólogos verificados: link en la bio
+
+#navidad #duelo #diciembre #saludmental #psicologia
+```
+
+**Moderación:** en este video hay que revisar los comentarios a diario. Si alguien menciona ideas de hacerse daño, se responde con la Línea de la Vida y el 911, sin dar consejos clínicos (protocolo de `docs/reglas_contenido.md`).
