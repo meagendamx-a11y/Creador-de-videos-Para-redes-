@@ -20,7 +20,7 @@ Para editar: `python3 produccion/editar.py contenido/<carpeta>/edicion.json`
 | 013 | Las personas que necesitan ruido para dormir | 14 s | ✅ | ✅ | ✅ |
 | 014 | Apego en una discusión (hablarlo ya o irte un rato) | 20 s | ✅ | ✅ | ✅ |
 | 015 | Sobrepensar de noche | 20 s | ✅ | ✅ | ✅ |
-| 016 | Diciembre con una silla vacía | 25 s | ✅ | ✅ | ✅ |
+| 016 | Diciembre con una silla vacía | 20.5 s | ✅ | ✅ | ✅ |
 
 Pendiente general: el nombre y la cédula del psicólogo para las descripciones.
 

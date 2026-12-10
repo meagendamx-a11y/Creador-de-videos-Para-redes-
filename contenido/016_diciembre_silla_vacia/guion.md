@@ -7,7 +7,7 @@
 | Base | Duelo y tristeza de temporada. Validar sin patologizar, proponer rituales de memoria y dar una señal clara de cuándo pedir ayuda. Protocolo de crisis: Línea de la Vida y 911 |
 | Personaje | El Observador |
 | Revisión clínica | ⏳ Pendiente (crédito solo en la descripción) |
-| Estado | ✅ Video terminado (25 s) |
+| Estado | ✅ Video terminado (20.5 s). La voz se corta después de "pide ayuda"; el número solo aparece en pantalla y en la descripción |
 
 ## Texto para ElevenLabs
 ```

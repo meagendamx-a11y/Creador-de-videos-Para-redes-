@@ -1,13 +1,10 @@
 {
-  "voz": "assets/voz.mp3",
+  "voz": "assets/voz_corta.mp3",
   "musica": "../../audio/musica/calm_piano_drift.mp3",
   "volumen_musica_db": -19,
   "pausa_inicial": 0.6,
   "correcciones": {
-    "44": "una",
-    "64": "800",
-    "65": "911",
-    "66": "2000."
+    "44": "una"
   },
   "resaltar": [
     "diciembre",

@@ -551,7 +551,7 @@ Contenido de divulgación. No sustituye una consulta profesional.
 
 ---
 
-# 016 · Diciembre con una silla vacía (25 s) · publicar antes del 20 dic
+# 016 · Diciembre con una silla vacía (20.5 s) · publicar antes del 20 dic
 
 ## YouTube
 **Título:** Si este diciembre te pesa, no eres la única persona 🕯️ #Shorts
