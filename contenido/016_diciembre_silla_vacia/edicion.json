@@ -1,0 +1,20 @@
+{
+  "voz": "assets/voz.mp3",
+  "musica": "../../audio/musica/calm_piano_drift.mp3",
+  "volumen_musica_db": -19,
+  "pausa_inicial": 0.6,
+  "correcciones": {"44": "una", "64": "800", "65": "911", "66": "2000."},
+  "resaltar": ["diciembre", "única", "recuerdos", "cambió", "feliz", "lugar", "vela", "canción", "ayuda"],
+  "firma": "",
+  "secciones": [
+    {"id": "A", "inicio": 0.0, "desde": 0.0, "velocidad": 1.15, "titulo": "¿Este diciembre te pesa?", "clip": "assets/A.mp4"}
+  ],
+  "titulos_extra": [
+    {"inicio": 4.4, "titulo": "Las fiestas traen recuerdos"},
+    {"inicio": 11.1, "titulo": "Puedes darle un lugar"},
+    {"inicio": 15.8, "titulo": "Línea de la Vida: 800 911 2000\\NEmergencias: 911"}
+  ],
+  "subir_px": 0,
+  "titulo_estilo": "limpio",
+  "subs_margen": 470
+}
