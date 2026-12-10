@@ -30,5 +30,5 @@ ACTION:
 0–2 s: The Observer starts lying on its side in bed looking at the nightstand, with a few small thought bubbles above its head; it sits up and turns on the small lamp (warm soft light).
 2–6 s: it takes the notebook and pencil and writes calmly on a page with simple scribble lines (no readable letters); as it writes, the thought bubbles shrink and float into the notebook.
 6–8 s: it closes the notebook, places it on the nightstand, turns off the lamp.
-8–10 s: it lies down, pulls the blanket up, closes its eyes with a soft smile and sleeps peacefully; a tiny "z" shape is NOT needed.
+8–10 s: it lies down, pulls the blanket up, closes its eyes with a soft smile and sleeps peacefully.
 ```
