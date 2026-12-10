@@ -15,6 +15,7 @@
 2. `docs/plan_de_trabajo.md`: en qué etapa vamos.
 3. `docs/decisiones.md`: lo ya decidido. No lo reabras sin una razón nueva.
 4. `docs/reglas_contenido.md`: reglas obligatorias para todo guion o video.
+5. `docs/formula_guion.md`: estructura de gancho, validación, explicación, acción y remate (basada en `investigacion/09_ganchos_y_formatos_ig.md`).
 
 ## Canal
 Canal de YouTube: **Psicología del día a día** (@psicologiacotidianamx-t7z). Marca/banner: **Psicología Cotidiana**. Descripciones: `marca/DESCRIPCION_CANAL.md`.
