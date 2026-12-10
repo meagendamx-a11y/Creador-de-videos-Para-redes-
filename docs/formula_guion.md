@@ -33,3 +33,22 @@ Basada en `investigacion/09_ganchos_y_formatos_ig.md`. Complementa `reglas_conte
 - Máximo 5 hashtags: 3–4 específicos del tema y 1 general (#psicologia).
 - Para el comentario fijado, una pregunta que se conteste con una palabra o una historia corta.
 - Portada: promesa honesta en 2–5 palabras y un fotograma del momento más expresivo.
+
+## Subtítulos y zonas seguras (1080×1920)
+- Los subtítulos son obligatorios. Mucha gente ve sin sonido, o con sonido pero leyendo a la vez.
+- Zonas que tapa la interfaz de Instagram y TikTok:
+  - Barra superior: y < 190.
+  - Botones laterales: x > 940 entre y 820 y 1590.
+  - Usuario y descripción: y > 1590.
+- El editor ya lo respeta:
+  - Títulos desde y=190.
+  - Subtítulos con base en y≈1450 (`subs_margen` 470) y 170 px por lado (`subs_lados`), así que nunca pasan de x=910.
+  - Si una línea no cabe, se parte en dos.
+- Antes de entregar, revisar un fotograma con la línea más larga contra estas zonas.
+
+## Ganchos "¿Por qué…?" (tendencia observada)
+- "¿Por qué huyes justo cuando la relación va bien?"
+- "¿Por qué te alejas justo cuando más te quieren?"
+- "¿Por qué desconfías aunque no te hayan dado motivos?"
+- "¿Por qué la persona con apego evitativo no te busca?"
+- "¿Por qué con extraños eres amable y con tu pareja explotas?"
