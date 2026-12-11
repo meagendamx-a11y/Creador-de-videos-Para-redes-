@@ -223,7 +223,7 @@ def _escala_pop(dt):
 
 # "vida" del personaje (v2): micro-movimientos hechos por código sobre la pose fija, para que no parezca foto.
 # Amplitudes chicas a propósito: se deben sentir, no notar. Periodos distintos y sin múltiplo común para que
-# el movimiento no se vea en bucle. Se apaga con "vida": false en edicion.json.
+# el movimiento no se vea en bucle. Apagado por defecto (decisión del fundador); se activa con "vida": true.
 RESPIRA_T, RESPIRA_A = 3.4, 0.010      # periodo (s) y estiramiento vertical de la respiración
 VAIVEN_T, VAIVEN_GRADOS = 5.3, 0.7     # balanceo lento alrededor de los pies
 HABLA_PX, HABLA_DUR = 3, 0.34          # pequeño "asentir" al inicio de cada palabra dicha
@@ -318,7 +318,7 @@ def render(base, cfg, dur, out, words=None):
             capas.append(dict(img=img, cx=x, piso=p.get("piso", PISO_Y), en=sc["inicio"], hasta=sc["_fin"],
                               zoom=sc.get("zoom", 0.04)))
     revisar_zonas(sprites, capas)
-    vida = cfg.get("vida", True)
+    vida = cfg.get("vida", False)  # decidido por el fundador: poses fijas; "vida": true lo reactiva
     habla = _pulsos_habla(words, int(math.ceil(dur * FPS)) + 1) if vida else None
 
     fondo = Image.new("RGB", (W, H), tuple(cfg.get("fondo", FONDO)))
