@@ -16,8 +16,8 @@
   "escenas": [
     {
       "inicio": 0,
-      "pose": "observadora/18_acostada",
-      "alto": 520,
+      "pose": "observadora/06_preocupada",
+      "alto": 720,
       "elementos": [
         {
           "tipo": "emoji",

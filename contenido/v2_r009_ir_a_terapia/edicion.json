@@ -18,7 +18,7 @@
   "escenas": [
     {
       "inicio": 0,
-      "pose": "observadora/20_sentada_banco",
+      "pose": "observadora/02_pensativa",
       "alto": 720,
       "elementos": [
         {
@@ -33,7 +33,7 @@
     },
     {
       "inicio": 3.6,
-      "pose": "observadora/11_explica",
+      "pose": "observadora/04_escribiendo",
       "lado": "izq",
       "alto": 760,
       "elementos": [
@@ -82,7 +82,7 @@
     },
     {
       "inicio": 18.1,
-      "pose": "observadora/04_escribiendo",
+      "pose": "observadora/05_aja",
       "lado": "izq",
       "alto": 720,
       "elementos": [

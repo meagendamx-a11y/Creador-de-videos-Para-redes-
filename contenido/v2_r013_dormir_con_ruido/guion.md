@@ -6,7 +6,7 @@
 | Audio | El mismo del original (`../013_ruido_para_dormir/assets/voz.mp3`) |
 | Formato | Corto · collage v2 · voz desde el cuadro 0 |
 | Gancho en pantalla | "¿No duermes sin un ruidito de fondo?" |
-| Estado | 🧪 Vista previa con poses provisionales; no publicar todavía |
+| Estado | ✅ Listo para publicar (poses provisionales de nuestras hojas de referencia) · **se publica el Vie 11-dic** |
 
 > ⚠ El audio original dice "No es manía: es tu forma de sentirte seguro", que se parece a la muletilla prohibida "no es X, es Y". Se deja igual para que la prueba sea limpia (mismo audio). En la versión larga v2 se reescribe.
 
@@ -14,8 +14,8 @@
 Es un **remake** de un Short que ya se publicó en v1: tiene **el mismo audio** y el **formato v2 (collage)**. Así comparamos solo el formato y el primer cuadro, porque el guion y la voz no cambian. El diseño del experimento está en `docs/sistema_v2.md` §9.1.
 
 ## Antes de publicar
-- [ ] Reemplazar las poses provisionales y las pendientes (tarjetas grises) por las de la biblioteca generada en Gemini y volver a renderizar.
-- [ ] Firma del psicólogo responsable (nombre y cédula): ⏳ pendiente.
+- [x] Sin tarjetas grises: todas las escenas usan poses provisionales (anotarlo en `metricas_v2.md`).
+- [ ] Firma del psicólogo responsable (nombre y cédula): ⏳ pendiente. Mientras tanto se publica como los v1, sin línea de revisión.
 - [ ] Publicar como **Short nuevo**, sin borrar el original, a una hora parecida a la del original.
 - [ ] Anotar las métricas a las 48 h y a los 7 días en `contenido/metricas_v2.md`.
 
@@ -24,10 +24,10 @@ Para renderizar: `python3 produccion/editar.py contenido/v2_r013_dormir_con_ruid
 ## Guion visual
 | Desde | Pose | Elementos |
 |---|---|---|
-| 0.0 s | observadora/18_acostada ⚠ pendiente | 🌀 🌙 · caja del gancho |
-| 3.6 s | observadora/02_pensativa (provisional) | lista "portazo / perro / claxon" · texto "lo constante tapa lo repentino" |
-| 7.4 s | observadora/05_aja (provisional) | 🧠 · texto "predecible = tranquilo" |
-| 9.6 s | observadora/10_respira (provisional) | 😴 |
+| 0.0 s | observadora/06_preocupada | 🌙 🌀 · caja del gancho |
+| 3.6 s | observadora/02_pensativa | lista "portazo / perro / claxon" · texto "lo constante tapa lo repentino" |
+| 7.4 s | observadora/05_aja | 🧠 · texto "predecible = tranquilo" |
+| 9.6 s | observadora/10_respira | 😴 |
 
 ## Textos para publicar (YouTube)
 La palabra clave va al inicio del título y en la primera línea de la descripción, y se usan 3 hashtags (ver `investigacion/12_estilos_subtitulos_captions_ai.md` y `docs/sistema_v2.md` §8).
@@ -43,7 +43,6 @@ Un sonido constante tapa los ruidos repentinos que te despiertan y le da a tu ce
 Si dormir te cuesta seguido, hablarlo con un profesional ayuda.
 
 Contenido de divulgación. No sustituye una consulta profesional.
-Revisó: [psicólogo/a, cédula — pendiente]
 ¿Quieres hablar con un psicólogo? Encuentra profesionales verificados en agendapsi.mx
 
 #dormir #insomnio #psicologia

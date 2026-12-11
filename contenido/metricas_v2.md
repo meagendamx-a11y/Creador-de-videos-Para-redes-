@@ -37,10 +37,10 @@ Fuente: captura de YouTube Studio → Shorts que compartió el fundador el 11-di
 **Lectura:** casi todos se quedan en ≈1.2–1.4 mil vistas, sin importar el tema ni la duración. Parece el "grupo de prueba" inicial que YouTube le da a cada Short; ninguno salió de ahí. El 008 se quedó muy abajo (420).
 
 ## Experimento de remakes (mismo audio, formato v2)
-Se publican como Shorts nuevos y se comparan contra el original a las 48 h y a los 7 días. Diseño: `docs/sistema_v2.md` §9.1.
+Se publican como Shorts nuevos y se comparan contra el original a las 48 h y a los 7 días. Diseño: `docs/sistema_v2.md` §9.1. Los 3 se publican con poses provisionales (de nuestras hojas de referencia), no con la biblioteca de Gemini.
 
-| Remake | Original (vistas) | Vistas 48 h | Vistas 7 d | % vistas vs. deslizados | % visto promedio | Guardados | Compartidos | Notas |
+| Remake (fecha) | Original (vistas) | Vistas 48 h | Vistas 7 d | % vistas vs. deslizados | % visto promedio | Guardados | Compartidos | Notas |
 |---|---|---|---|---|---|---|---|---|
-| v2_r014 peleas de pareja | 014 (1,403) | | | | | | | |
-| v2_r013 dormir con ruido | 013 (1,259) | | | | | | | |
-| v2_r009 ir a terapia | 009 (1,254) | | | | | | | |
+| v2_r014 peleas de pareja (jue 10-dic) | 014 (1,403) | | | | | | | |
+| v2_r013 dormir con ruido (vie 11-dic) | 013 (1,259) | | | | | | | |
+| v2_r009 ir a terapia (sáb 12-dic) | 009 (1,254) | | | | | | | |

@@ -41,21 +41,19 @@
   - Si los remakes ganan, el formato v2 sirve.
   - Si pierden, el diseño v1 estaba aportando algo y la ronda 2 nos dirá si era el movimiento.
 
-## Ronda 2 · ¿Ayuda el movimiento? Las mismas 3 escenas, animadas con Gemini (3 videos)
-**Pregunta:** con el mismo audio, el mismo guion visual y el mismo diseño de pantalla, ¿el personaje animado rinde más que el fijo?
+## Ronda 2 · Videos nuevos: dibujos fijos frente a animados, y después el gancho (2 guiones, 6 videos)
+Idea del fundador: **cada video nuevo se publica en parejas**, para que el tema sea el mismo y la comparación quede limpia.
 
-- **B:** los mismos 3 remakes de la ronda 1, pero cada pose fija se reemplaza por un clip corto de Gemini del personaje haciendo esa misma acción.
-- **Se comparan tres versiones del mismo audio:**
-  - el original v1, con clips de Gemini y diseño viejo;
-  - la versión A, de la ronda 1: collage con poses fijas;
-  - la versión B: collage con clips animados.
+- **Día 1 del guion:** se publica el mismo video nuevo en dos versiones, con el mismo audio y el mismo diseño de pantalla:
+  - una con **dibujos fijos** (collage);
+  - otra con el personaje **animado por Gemini**.
+  - Se suben a horas distintas (mañana y tarde) y el orden se alterna entre guiones, para que la hora no favorezca siempre a la misma versión.
+- **Día 2 del guion:** se publica el mismo video con **otro gancho**. Solo se vuelve a grabar la primera frase y se cambia la caja amarilla. Va en la versión de dibujos fijos y se compara contra la del día 1.
+- Cada comparación cambia **una sola cosa**: primero el movimiento y luego el gancho.
+- **Riesgo:** el mismo audio el mismo día puede repartirse el público y una versión le puede quitar vistas a la otra. Por eso se alterna el orden y se mira sobre todo el "% vistas vs. deslizados" y el % visto, además de las vistas.
 - **Qué falta:**
-  - **Claude:** que el modo collage acepte `"clip"` en lugar de `"pose"` en una escena, y probar que la v1 no cambie.
-  - **Fundador:** generar 14 clips en Gemini (5 para el 014, 4 para el 013 y 5 para el 009). Claude escribe los prompts.
-- **Riesgo:** es el mismo audio por tercera vez. Quien ya lo vio puede deslizarlo, y eso castiga un poco a B. Por eso B se publica en el mismo orden que A (014, 013, 009) y se compara cada B con su A.
-- **Lectura:**
-  - Si B gana por mucho, el movimiento vale la pena y se usan clips en las escenas clave.
-  - Si empatan, nos quedamos con las poses fijas porque son gratis y más rápidas.
+  - **Claude:** 2 guiones de unos 60 s, con 2 ganchos cada uno; prompts de clips para Gemini; que el modo collage acepte `"clip"` en lugar de `"pose"`, probando que la v1 no cambie.
+  - **Fundador:** aprobar los guiones; grabar las voces y las frases alternativas del gancho; generar en Gemini las poses y unos 5 clips por guion.
 
 ## Ronda 3 · Largo frente a corto y tipos de gancho (con el formato ganador)
 - Mitad de 55–75 s y mitad de 20–30 s.
@@ -64,17 +62,18 @@
 
 ---
 
-## Calendario: semana del 11 al 18 de diciembre de 2026
+## Calendario: del jueves 10 al viernes 18 de diciembre de 2026
 | Día | Publicar | Claude | Fundador |
 |---|---|---|---|
-| Vie 11 | **A · 014** (peleas de pareja) | Ajusta los 3 remakes para que no salgan tarjetas grises y escribe los 14 prompts de clips | Publica el 014-A. Empieza las poses en Gemini |
-| Sáb 12 | **A · 013** (dormir con ruido) | Agrega clips al modo collage (con prueba de la v1). Revisa las poses nuevas y vuelve a renderizar | Publica. Genera los clips del 014-B (5) |
-| Dom 13 | **A · 009** (ir a terapia) | Arma el 014-B. Anota las 48 h del 014-A | Publica. Genera los clips del 013-B (4) y del 009-B (5) |
-| Lun 14 | **B · 014** | Arma el 013-B y el 009-B | Publica. Pasa las métricas a 48 h del 013-A |
-| Mar 15 | **B · 013** | Anota las métricas | Publica |
-| Mié 16 | **B · 009** | Anota las métricas | Publica |
-| Jue 17 | — | Escribe los 3 guiones nuevos de la ronda 3 | Pasa las métricas de los 6 videos |
-| Vie 18 | — | **Análisis**: original frente a A frente a B, todos a 48 h. Decisión sobre el formato | Revisa y decide |
+| Jue 10 | **Remake 014** (peleas de pareja) | Remakes listos con poses provisionales | Programa los 3 remakes |
+| Vie 11 | **Remake 013** (dormir con ruido) | Escribe los 2 guiones nuevos, con 2 ganchos cada uno, y los prompts de clips | Aprueba los guiones y genera las poses |
+| Sáb 12 | **Remake 009** (ir a terapia) | Agrega clips al modo collage (con prueba de la v1). Anota las 48 h del 014 | Graba las voces y genera los clips del guion 1 |
+| Dom 13 | **Nuevo 1 · fijo** (mañana) + **Nuevo 1 · animado** (tarde) | Renderiza y anota las métricas | Publica |
+| Lun 14 | **Nuevo 1 · gancho B** (fijo) | Renderiza el guion 2 | Genera los clips del guion 2 |
+| Mar 15 | **Nuevo 2 · animado** (mañana) + **Nuevo 2 · fijo** (tarde) | Anota las métricas | Publica |
+| Mié 16 | **Nuevo 2 · gancho B** (fijo) | Anota las métricas | Publica |
+| Jue 17 | — | Prepara el análisis | Pasa las métricas a 48 h |
+| Vie 18 | — | **Análisis:** remakes frente a originales, fijo frente a animado, gancho A frente a gancho B | Decide el formato y los ganchos |
 
-- El viernes 18 se decide con las **48 h**, porque es la única medida que tendrán los 6 videos. Las de 7 días se anotan la semana siguiente para confirmar.
+- El viernes 18 se decide con las **48 h**, porque es la única medida que tendrán todos los videos. Las de 7 días se anotan la semana siguiente para confirmar.
 - Las poses son la misma biblioteca para A y para B. Si un día no están listas, se usan las provisionales y se anota en `metricas_v2.md`.

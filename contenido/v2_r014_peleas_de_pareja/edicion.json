@@ -18,8 +18,6 @@
   "escenas": [
     {
       "inicio": 0,
-      "pose": "pareja/02_discuten",
-      "alto": 760,
       "elementos": [
         {
           "tipo": "emoji",
@@ -36,6 +34,19 @@
           "x": 850,
           "y": 760,
           "en": 2.8
+        }
+      ],
+      "poses": [
+        {
+          "pose": "observadora/02_pensativa",
+          "x": 300,
+          "alto": 640,
+          "espejo": true
+        },
+        {
+          "pose": "observador/02_pensativo",
+          "x": 770,
+          "alto": 640
         }
       ]
     },
@@ -64,9 +75,6 @@
     },
     {
       "inicio": 8.1,
-      "pose": "observador/04_brazos_cruzados",
-      "lado": "der",
-      "alto": 760,
       "elementos": [
         {
           "tipo": "globo",
@@ -84,12 +92,13 @@
           "y": 1060,
           "en": 10.6
         }
-      ]
+      ],
+      "pose": "observador/02_pensativo",
+      "x": 760,
+      "alto": 700
     },
     {
       "inicio": 11.8,
-      "pose": "pareja/01_abrazo",
-      "alto": 760,
       "elementos": [
         {
           "tipo": "texto",
@@ -99,6 +108,20 @@
           "y": 735,
           "en": 12.4,
           "subrayar": true
+        }
+      ],
+      "poses": [
+        {
+          "pose": "observadora/06_preocupada",
+          "x": 320,
+          "alto": 640,
+          "espejo": true
+        },
+        {
+          "pose": "observador/02_pensativo",
+          "x": 770,
+          "alto": 640,
+          "espejo": true
         }
       ]
     },

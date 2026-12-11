@@ -6,14 +6,14 @@
 | Audio | El mismo del original (`../009_terapia_mas_que_hablar/assets/voz.mp3`) |
 | Formato | Corto · collage v2 · voz desde el cuadro 0 |
 | Gancho en pantalla | "¿Ir a terapia es solo hablar?" |
-| Estado | 🧪 Vista previa con poses provisionales; no publicar todavía |
+| Estado | ✅ Listo para publicar (poses provisionales de nuestras hojas de referencia) · **se publica el Sáb 12-dic** |
 
 ## Qué es este video
 Es un **remake** de un Short que ya se publicó en v1: tiene **el mismo audio** y el **formato v2 (collage)**. Así comparamos solo el formato y el primer cuadro, porque el guion y la voz no cambian. El diseño del experimento está en `docs/sistema_v2.md` §9.1.
 
 ## Antes de publicar
-- [ ] Reemplazar las poses provisionales y las pendientes (tarjetas grises) por las de la biblioteca generada en Gemini y volver a renderizar.
-- [ ] Firma del psicólogo responsable (nombre y cédula): ⏳ pendiente.
+- [x] Sin tarjetas grises: todas las escenas usan poses provisionales (anotarlo en `metricas_v2.md`).
+- [ ] Firma del psicólogo responsable (nombre y cédula): ⏳ pendiente. Mientras tanto se publica como los v1, sin línea de revisión.
 - [ ] Publicar como **Short nuevo**, sin borrar el original, a una hora parecida a la del original.
 - [ ] Anotar las métricas a las 48 h y a los 7 días en `contenido/metricas_v2.md`.
 
@@ -22,11 +22,11 @@ Para renderizar: `python3 produccion/editar.py contenido/v2_r009_ir_a_terapia/ed
 ## Guion visual
 | Desde | Pose | Elementos |
 |---|---|---|
-| 0.0 s | observadora/20_sentada_banco ⚠ pendiente | 💬 · caja del gancho |
-| 3.6 s | observadora/11_explica ⚠ pendiente | lista "tus emociones / tus patrones / tus creencias" (aparece al decirlo) |
-| 13.3 s | observadora/19_lupa (provisional) | texto "lo que ya haces bien" · ✨ |
-| 18.1 s | observadora/04_escribiendo (provisional) | 🧰 |
-| 21.0 s | observadora/10_respira (provisional) | 🤝 |
+| 0.0 s | observadora/02_pensativa | 💬 · caja del gancho |
+| 3.6 s | observadora/04_escribiendo | lista "tus emociones / tus patrones / tus creencias" (aparece al decirlo) |
+| 13.3 s | observadora/19_lupa | texto "lo que ya haces bien" · ✨ |
+| 18.1 s | observadora/05_aja | 🧰 |
+| 21.0 s | observadora/10_respira | 🤝 |
 
 ## Textos para publicar (YouTube)
 La palabra clave va al inicio del título y en la primera línea de la descripción, y se usan 3 hashtags (ver `investigacion/12_estilos_subtitulos_captions_ai.md` y `docs/sistema_v2.md` §8).
@@ -42,7 +42,6 @@ Hablar es el inicio. En terapia también entiendes de dónde vienen tus emocione
 Cada proceso es diferente, y vale la pena elegir con calma con quién hacerlo.
 
 Contenido de divulgación. No sustituye una consulta profesional.
-Revisó: [psicólogo/a, cédula — pendiente]
 ¿Quieres empezar? Encuentra psicólogos verificados en agendapsi.mx
 
 #terapia #psicologia #saludmental
