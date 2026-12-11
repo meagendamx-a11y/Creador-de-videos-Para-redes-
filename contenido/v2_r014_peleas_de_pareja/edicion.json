@@ -38,23 +38,19 @@
       ],
       "poses": [
         {
-          "pose": "observadora/02_pensativa",
-          "x": 300,
-          "alto": 640,
-          "espejo": true
+          "pose": "observadora/11_explica",
+          "x": 330,
+          "alto": 700
         },
         {
-          "pose": "observador/02_pensativo",
+          "pose": "observador/04_brazos_cruzados",
           "x": 770,
-          "alto": 640
+          "alto": 720
         }
       ]
     },
     {
       "inicio": 4.4,
-      "pose": "observadora/06_preocupada",
-      "lado": "izq",
-      "alto": 760,
       "elementos": [
         {
           "tipo": "globo",
@@ -71,7 +67,10 @@
           "y": 1050,
           "en": 7.1
         }
-      ]
+      ],
+      "pose": "observadora/06_preocupada",
+      "lado": "izq",
+      "alto": 760
     },
     {
       "inicio": 8.1,
@@ -93,9 +92,9 @@
           "en": 10.6
         }
       ],
-      "pose": "observador/02_pensativo",
-      "x": 760,
-      "alto": 700
+      "pose": "observador/04_brazos_cruzados",
+      "lado": "der",
+      "alto": 760
     },
     {
       "inicio": 11.8,
@@ -110,26 +109,11 @@
           "subrayar": true
         }
       ],
-      "poses": [
-        {
-          "pose": "observadora/06_preocupada",
-          "x": 320,
-          "alto": 640,
-          "espejo": true
-        },
-        {
-          "pose": "observador/02_pensativo",
-          "x": 770,
-          "alto": 640,
-          "espejo": true
-        }
-      ]
+      "pose": "pareja/01_abrazo",
+      "alto": 660
     },
     {
       "inicio": 14.8,
-      "pose": "observadora/04_escribiendo",
-      "lado": "izq",
-      "alto": 720,
       "elementos": [
         {
           "tipo": "chat",
@@ -151,7 +135,10 @@
           "y": 725,
           "en": 16.6
         }
-      ]
+      ],
+      "pose": "observadora/04_escribiendo",
+      "lado": "izq",
+      "alto": 720
     }
   ]
 }

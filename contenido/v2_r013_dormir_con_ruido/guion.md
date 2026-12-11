@@ -6,7 +6,7 @@
 | Audio | El mismo del original (`../013_ruido_para_dormir/assets/voz.mp3`) |
 | Formato | Corto · collage v2 · voz desde el cuadro 0 |
 | Gancho en pantalla | "¿No duermes sin un ruidito de fondo?" |
-| Estado | ⏳ Espera el lote 1 de poses de Gemini: las provisionales se ven borrosas. Con las poses nuevas se vuelve a renderizar |
+| Estado | ✅ Listo para publicar con las poses de Gemini (lote 1) · **se publica el Vie 11-dic** |
 
 > ⚠ El audio original dice "No es manía: es tu forma de sentirte seguro", que se parece a la muletilla prohibida "no es X, es Y". Se deja igual para que la prueba sea limpia (mismo audio). En la versión larga v2 se reescribe.
 
@@ -14,7 +14,7 @@
 Es un **remake** de un Short que ya se publicó en v1: tiene **el mismo audio** y el **formato v2 (collage)**. Así comparamos solo el formato y el primer cuadro, porque el guion y la voz no cambian. El diseño del experimento está en `docs/sistema_v2.md` §9.1.
 
 ## Antes de publicar
-- [ ] Cambiar las poses provisionales (borrosas) por el lote 1 de Gemini (`personaje/biblioteca_poses/PROMPTS_POSES.md`) y volver a renderizar.
+- [x] Poses del lote 1 de Gemini en la biblioteca.
 - [ ] Firma del psicólogo responsable (nombre y cédula): ⏳ pendiente. Mientras tanto se publica como los v1, sin línea de revisión.
 - [ ] Publicar como **Short nuevo**, sin borrar el original, a una hora parecida a la del original.
 - [ ] Anotar las métricas a las 48 h y a los 7 días en `contenido/metricas_v2.md`.
@@ -24,7 +24,7 @@ Para renderizar: `python3 produccion/editar.py contenido/v2_r013_dormir_con_ruid
 ## Guion visual
 | Desde | Pose | Elementos |
 |---|---|---|
-| 0.0 s | observadora/06_preocupada | 🌙 🌀 · caja del gancho |
+| 0.0 s | observadora/18_acostada | 🌙 🌀 · caja del gancho |
 | 3.6 s | observadora/02_pensativa | lista "portazo / perro / claxon" · texto "lo constante tapa lo repentino" |
 | 7.4 s | observadora/05_aja | 🧠 · texto "predecible = tranquilo" |
 | 9.6 s | observadora/10_respira | 😴 |

@@ -30,10 +30,14 @@ En `edicion.json` se llaman sin la extensión: `"pose": "observadora/03_telefono
 ## Estado
 | Grupo | Generadas | Total |
 |---|---|---|
-| La Observadora | 0 | 20 |
-| El Observador | 0 | 6 |
-| Pareja | 0 | 4 |
+| La Observadora | 9 (02, 04, 05, 06, 10, 11, 18, 19, 20) | 20 |
+| El Observador | 1 (la 04) | 6 |
+| Pareja | 1 (01 abrazo; falta guardar 02 discuten) | 4 |
 
 Provisionales, solo para vista previa:
 - observadora: 02, 04, 05, 06, 10 y 19
 - observador: 02 y 05
+
+**Cómo importar una pose:** `python3 produccion/importar_pose.py <imagen> <grupo/nombre>`. Vuelve transparente el fondo blanco (el del video es crema), incluidos los huecos encerrados, y recorta.
+
+**Observaciones del lote 1:** la 05 (ajá) trae pestañas y rubor, y el abrazo trae rubor; la ficha los prohíbe, así que conviene volver a generarlas. Algunas poses traen cuello de tortuga en lugar de cuello redondo.

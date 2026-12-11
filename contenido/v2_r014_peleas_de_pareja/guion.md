@@ -6,13 +6,13 @@
 | Audio | El mismo del original (`../014_apego_en_discusion/assets/voz.mp3`) |
 | Formato | Corto · collage v2 · voz desde el cuadro 0 |
 | Gancho en pantalla | "¿Hablarlo ya o irte un rato?" |
-| Estado | ⏳ Espera el lote 1 de poses de Gemini: las provisionales se ven borrosas. Con las poses nuevas se vuelve a renderizar |
+| Estado | ✅ Listo para publicar con las poses de Gemini (lote 1) · **se publica el Jue 10-dic** |
 
 ## Qué es este video
 Es un **remake** de un Short que ya se publicó en v1: tiene **el mismo audio** y el **formato v2 (collage)**. Así comparamos solo el formato y el primer cuadro, porque el guion y la voz no cambian. El diseño del experimento está en `docs/sistema_v2.md` §9.1.
 
 ## Antes de publicar
-- [ ] Cambiar las poses provisionales (borrosas) por el lote 1 de Gemini (`personaje/biblioteca_poses/PROMPTS_POSES.md`) y volver a renderizar.
+- [x] Poses del lote 1 de Gemini en la biblioteca.
 - [ ] Firma del psicólogo responsable (nombre y cédula): ⏳ pendiente. Mientras tanto se publica como los v1, sin línea de revisión.
 - [ ] Publicar como **Short nuevo**, sin borrar el original, a una hora parecida a la del original.
 - [ ] Anotar las métricas a las 48 h y a los 7 días en `contenido/metricas_v2.md`.
@@ -22,10 +22,10 @@ Para renderizar: `python3 produccion/editar.py contenido/v2_r014_peleas_de_parej
 ## Guion visual
 | Desde | Pose | Elementos |
 |---|---|---|
-| 0.0 s | observadora/02_pensativa (espejo) + observador/02_pensativo, espalda con espalda | 💬 🚪 · caja del gancho |
+| 0.0 s | observadora/11_explica + observador/04_brazos_cruzados (en lugar de pareja/02_discuten) | 💬 🚪 · caja del gancho |
 | 4.4 s | observadora/06_preocupada | globo "¿y si se va y ya no vuelve?" · 💔 |
-| 8.1 s | observador/02_pensativo | globo "si me quedo, exploto" · 🌋 |
-| 11.8 s | observadora/06_preocupada + observador/02_pensativo, de frente | texto "mismo miedo, mismo deseo" |
+| 8.1 s | observador/04_brazos_cruzados | globo "si me quedo, exploto" · 🌋 |
+| 11.8 s | pareja/01_abrazo | texto "mismo miedo, mismo deseo" |
 | 14.8 s | observadora/04_escribiendo | chat "necesito 20 min y luego regreso a hablar" · ⏱️ |
 
 ## Textos para publicar (YouTube)

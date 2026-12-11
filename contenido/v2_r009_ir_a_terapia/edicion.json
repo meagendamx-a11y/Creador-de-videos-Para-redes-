@@ -18,8 +18,6 @@
   "escenas": [
     {
       "inicio": 0,
-      "pose": "observadora/02_pensativa",
-      "alto": 720,
       "elementos": [
         {
           "tipo": "emoji",
@@ -29,13 +27,12 @@
           "y": 760,
           "en": 1.2
         }
-      ]
+      ],
+      "pose": "observadora/20_sentada_banco",
+      "alto": 740
     },
     {
       "inicio": 3.6,
-      "pose": "observadora/04_escribiendo",
-      "lado": "izq",
-      "alto": 760,
       "elementos": [
         {
           "tipo": "lista",
@@ -53,7 +50,10 @@
           ],
           "tam": 48
         }
-      ]
+      ],
+      "pose": "observadora/11_explica",
+      "lado": "izq",
+      "alto": 760
     },
     {
       "inicio": 13.3,
@@ -82,7 +82,7 @@
     },
     {
       "inicio": 18.1,
-      "pose": "observadora/05_aja",
+      "pose": "observadora/04_escribiendo",
       "lado": "izq",
       "alto": 720,
       "elementos": [
