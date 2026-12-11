@@ -30,6 +30,7 @@ Cada video guarda sus imágenes en `contenido/NNN_tema/publicacion/`:
 | 011 | ✅ | ✅ |
 | 012 | — | ✅ |
 | 013 | — | ✅ |
+| v2_r014, v2_r013, v2_r009 | — (Shorts) | ✅ con `produccion/portada_v2.py` |
 | 008 | — | ✅ |
 | 009 | — | ✅ |
 | 010 | — | ✅ |

@@ -65,9 +65,9 @@ Idea del fundador: **cada video nuevo se publica en parejas**, para que el tema 
 ## Calendario: del jueves 10 al viernes 18 de diciembre de 2026
 | Día | Publicar | Claude | Fundador |
 |---|---|---|---|
-| Jue 10 | **Remake 014** (peleas de pareja) | Lote 1 importado (`produccion/importar_pose.py`) y remakes renderizados | Programa los 3 remakes |
-| Vie 11 | **Remake 013** (dormir con ruido) | Escribe los 2 guiones nuevos, con 2 ganchos cada uno, y los prompts de clips | Aprueba los guiones y genera las poses |
-| Sáb 12 | **Remake 009** (ir a terapia) | Agrega clips al modo collage (con prueba de la v1). Anota las 48 h del 014 | Graba las voces y genera los clips del guion 1 |
+| Jue 10 | **Remake 014** + **Remake 013** (separados unas horas) | Lote 1 importado (`produccion/importar_pose.py`) y remakes renderizados | Programa los 3 remakes |
+| Vie 11 | **Remake 009** (ir a terapia) | Escribe los 2 guiones nuevos, con 2 ganchos cada uno, y los prompts de clips | Aprueba los guiones y genera las poses |
+| Sáb 12 | — | Agrega clips al modo collage (con prueba de la v1). Anota las 48 h del 014 | Graba las voces y genera los clips del guion 1 |
 | Dom 13 | **Nuevo 1 · fijo** (mañana) + **Nuevo 1 · animado** (tarde) | Renderiza y anota las métricas | Publica |
 | Lun 14 | **Nuevo 1 · gancho B** (fijo) | Renderiza el guion 2 | Genera los clips del guion 2 |
 | Mar 15 | **Nuevo 2 · animado** (mañana) + **Nuevo 2 · fijo** (tarde) | Anota las métricas | Publica |
@@ -77,3 +77,5 @@ Idea del fundador: **cada video nuevo se publica en parejas**, para que el tema 
 
 - El viernes 18 se decide con las **48 h**, porque es la única medida que tendrán todos los videos. Las de 7 días se anotan la semana siguiente para confirmar.
 - **Ajuste del 10-dic:** los remakes no se publican con las poses provisionales, porque son recortes de unos 200 px y se ven borrosos (el fundador los rechazó). Ese mismo día llegó el lote 1 de Gemini y se mantuvo el calendario original: jueves, viernes y sábado.
+
+- **Ajuste del 10-dic (fundador):** el 014 y el 013 salen el jueves y el 009 el viernes. Textos y portadas en `contenido/PUBLICACION_remakes_v2.md`.
