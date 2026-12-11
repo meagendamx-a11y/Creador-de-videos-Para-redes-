@@ -4,7 +4,6 @@
   "musica": "../../audio/musica/calma_suave.mp3",
   "volumen_musica_db": -18,
   "titulo": "Dormir con ruido",
-  "manual": "(manual para quien no duerme sin ventilador)",
   "gancho": "¿No duermes sin un ruidito de fondo?",
   "gancho_hasta": 3.5,
   "resaltar": [

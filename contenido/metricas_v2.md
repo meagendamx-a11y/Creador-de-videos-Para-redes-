@@ -13,9 +13,9 @@ Se anotan **a las 48 h y a los 7 días** de publicar. Las fuentes son TikTok Stu
   - 3 = situación en segunda persona
   - 4 = contraste
 
-| # | Tema | Formato (largo/corto) | Gancho (1–4) | ¿Manual? | Plataforma | Fecha | Vistas 48 h | Vistas 7 d | Ret. 3 s | Completo | Guardados | Compartidos | G+C/1000 | Seg/1000 | Notas |
-|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
-| | | | | | | | | | | | | | | | |
+| # | Tema | Formato (largo/corto) | Gancho (1–4) | Plataforma | Fecha | Vistas 48 h | Vistas 7 d | Ret. 3 s | Completo | Guardados | Compartidos | G+C/1000 | Seg/1000 | Notas |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| | | | | | | | | | | | | | | |
 
 ## Audiencia (para confirmar la hipótesis del público femenino)
 | Fecha | Plataforma | % mujeres | % hombres | Edad principal | País principal |

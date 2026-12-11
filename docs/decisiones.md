@@ -47,6 +47,7 @@ Formato: fecha · decisión · por qué · estado.
 | 2026-12-11 | **Hashtags: 3–5 específicos**, como etiqueta. La palanca real es la palabra clave dicha en voz, escrita en pantalla y puesta en la primera línea de la descripción | Instagram: neutros o negativos. TikTok: +4 a +11% (correlación). YouTube: 3 arriba del título (informe 10) | ✅ Decidido |
 | 2026-12-11 | **Métrica guía: (guardados + compartidos)/1000**, con meta ≥ 20. Se registra en `contenido/metricas_v2.md` | Es la señal que más premian las plataformas; las referencias están entre 22 y 40 | ✅ Decidido |
 | 2026-12-11 | **Poses fijas, sin movimiento del personaje.** Solo se animan los elementos (globos, listas, emojis, chat, flechas) y el zoom lento de la escena. Se probó una "respiración" hecha por código (respiración, vaivén y asentir); queda disponible con `"vida": true`. No se usa video de Gemini | El fundador comparó lado a lado y eligió sin movimiento. Ventajas: gratis, el personaje siempre igual, sin cortes | ✅ Decidido por el fundador |
+| 2026-12-10 | **Se elimina la línea "(manual para…)"** debajo del título. Queda solo el título con el tema | Al fundador no le gusta | ✅ Decidido por el fundador · reemplaza la regla de "línea manual opcional" |
 
 ## Pendientes de decisión del fundador
 - Si El Observador lleva un acento distintivo (bufanda, color) para diferenciarse de Baymax y del muñeco de stock. Ver `personaje/observer/variantes.png`.

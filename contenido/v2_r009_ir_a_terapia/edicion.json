@@ -4,7 +4,6 @@
   "musica": "../../audio/musica/calm_piano_drift.mp3",
   "volumen_musica_db": -18,
   "titulo": "Ir a terapia",
-  "manual": "(manual para quien cree que solo es hablar)",
   "gancho": "¿Ir a terapia es solo hablar?",
   "gancho_hasta": 3.5,
   "resaltar": [

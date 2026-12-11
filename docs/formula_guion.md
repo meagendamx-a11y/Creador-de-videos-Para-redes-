@@ -11,7 +11,6 @@
 3. **Datos del collage:**
    - título (el tema en 1–3 palabras);
    - gancho escrito (máximo 9 palabras);
-   - línea "manual" opcional;
    - palabras para resaltar.
 4. **Texto para publicar:** primera línea igual al gancho, cuerpo, 3–5 hashtags, nota de transparencia y firma del psicólogo.
 5. **Fuente** del concepto, para que el psicólogo la revise.
@@ -37,7 +36,7 @@
 - **Una frase paralela fácil de recordar:** "Tú te acercas para calmarte. Él se aleja para lo mismo."
   - Se escribe en dos frases paralelas.
   - **Nunca** con la muletilla "no es esto, sino aquello" ni "no es X, es Y".
-- **Humor:** 1 o 2 guiños ligeros por video, del tipo "(manual para quien repasa todo a las 2 a. m.)". Nunca en temas de crisis, duelo, abuso ni autolesión.
+- **Humor:** 1 o 2 guiños ligeros por video, dichos en la voz o en un globo, no en una línea fija bajo el título. Nunca en temas de crisis, duelo, abuso ni autolesión.
 - **Hablar de otra persona funciona para compartir** ("estar con alguien que…"), pero sin diagnosticarla. Se usa "puede", "algunas personas", "a veces".
 - **Cierre en bucle:** la última frase regresa al gancho. No pedir "sígueme"; si acaso, una invitación honesta a mandárselo a alguien.
 

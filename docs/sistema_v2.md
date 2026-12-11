@@ -35,7 +35,7 @@ Si un corto rinde bien en retención a 3 s o en compartidos, su tema pasa a la v
 |---|---|---|
 | Barra de la app | y < 190 | Nada |
 | **Título fijo** | y ≈ 236–360 | El tema en caja oscura (`#1D1D2B`, letra blanca, Nunito 84): "APEGO EVITATIVO" |
-| Línea "manual" (opcional) | y ≈ 392 | "(manual para quien…)", en gris y pequeña. Solo cuando suene natural |
+| ~~Línea "manual"~~ | — | **Eliminada** (decisión del fundador, 10-dic). Solo va el título con el tema |
 | **Gancho / subtítulos** | y ≈ 460–620 | 0–3 s: la pregunta gancho en caja amarilla (`#FFD84A`, Nunito 76). Después: los subtítulos |
 | **Escenario** | y ≈ 640–1560 | La Observadora (piso en y=1500) y los elementos del collage |
 | Botones laterales | x > 940 entre y 820–1590 | Ningún elemento |
@@ -103,7 +103,6 @@ Comando: `python3 produccion/editar.py contenido/<carpeta>/edicion.json` (el có
   "musica": "../../audio/musica/calm_piano_drift.mp3",
   "volumen_musica_db": -18,
   "titulo": "Apego evitativo",
-  "manual": "(manual para quien siempre espera el mensaje)",
   "gancho": "¿Por qué se aleja justo cuando todo va bien?",
   "gancho_hasta": 3.0,
   "resaltar": ["alarma", "desactivación"],
@@ -158,7 +157,6 @@ Comando: `python3 produccion/editar.py contenido/<carpeta>/edicion.json` (el có
 - **Qué comparamos:**
   - tipo de gancho (4 tipos);
   - largo frente a corto;
-  - con y sin la línea "manual";
   - temas de pareja frente a temas personales.
 - **Métricas** de cada video, a las 48 h y a los 7 días, anotadas en `contenido/metricas_v2.md`:
   - vistas;
