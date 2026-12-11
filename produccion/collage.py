@@ -221,6 +221,48 @@ def _escala_pop(dt):
     return s, int(255 * min(1, k * 2.5))
 
 
+# "vida" del personaje (v2): micro-movimientos hechos por código sobre la pose fija, para que no parezca foto.
+# Amplitudes chicas a propósito: se deben sentir, no notar. Periodos distintos y sin múltiplo común para que
+# el movimiento no se vea en bucle. Se apaga con "vida": false en edicion.json.
+RESPIRA_T, RESPIRA_A = 3.4, 0.010      # periodo (s) y estiramiento vertical de la respiración
+VAIVEN_T, VAIVEN_GRADOS = 5.3, 0.7     # balanceo lento alrededor de los pies
+HABLA_PX, HABLA_DUR = 3, 0.34          # pequeño "asentir" al inicio de cada palabra dicha
+
+
+def _pulsos_habla(words, n):
+    """Por cuadro, 0..1: un pulso suave al inicio de cada palabra (usa los tiempos de whisper ya desplazados)."""
+    env = [0.0] * n
+    for w in words or []:
+        f0 = int(w["s"] * FPS)
+        for f in range(f0, min(n, f0 + int(HABLA_DUR * FPS) + 1)):
+            k = (f / FPS - w["s"]) / HABLA_DUR
+            if 0 <= k <= 1:
+                env[f] = max(env[f], math.sin(k * math.pi))
+    return env
+
+
+def _pose_animada(img, cx, piso, s, t, fase, habla):
+    """Transforma la pose con una sola afín (escala, respiración, vaivén, asentir) anclada en los pies.
+
+    Va con precisión de subpíxel y filtro bicúbico: redondear a píxeles enteros en cada cuadro produce
+    un temblor visible en zooms lentos. Devuelve (imagen RGBA, x, y) para pegar en el cuadro."""
+    w, h = img.size
+    r = math.sin(2 * math.pi * t / RESPIRA_T + fase)
+    sy = s * (1 + RESPIRA_A * r + 0.004 * habla)
+    sx = s * (1 - 0.35 * RESPIRA_A * r)          # al estirarse se angosta un poco (conserva el volumen)
+    ang = math.radians(VAIVEN_GRADOS * math.sin(2 * math.pi * t / VAIVEN_T + 1.7 * fase))
+    ax, ay = cx, piso - HABLA_PX * habla        # el ancla (pies) sube apenas al asentir
+    bw, bh = int(w * sx * 1.08) + 8, int(h * sy * 1.02) + 16
+    x0, y0 = math.floor(ax - bw / 2), math.floor(ay - bh + 12)
+    ox, oy = x0 - ax, y0 - ay
+    co, si = math.cos(ang), math.sin(ang)
+    a, b, d, e = co / sx, si / sx, -si / sy, co / sy   # inversa de (rotación · escala): salida → pose
+    data = (a, b, a * ox + b * oy + w / 2, d, e, d * ox + e * oy + h)
+    # premultiplicado para que el bicúbico no deje un halo oscuro/blanco en el borde transparente
+    im = img.convert("RGBa").transform((bw, bh), Image.AFFINE, data, Image.BICUBIC).convert("RGBA")
+    return im, x0, y0
+
+
 def revisar_zonas(sprites, capas):
     """Avisa si algo cae donde la app pone botones (derecha) o nombre/descripción (abajo),
     o si un texto/lista tapa a un personaje que está en pantalla al mismo tiempo."""
@@ -251,8 +293,10 @@ def revisar_zonas(sprites, capas):
     return avisos
 
 
-def render(base, cfg, dur, out):
-    """Dibuja el video mudo del collage en `out` (MP4 1080×1920, 30 fps)."""
+def render(base, cfg, dur, out, words=None):
+    """Dibuja el video mudo del collage en `out` (MP4 1080×1920, 30 fps).
+
+    `words` (tiempos de whisper) solo se usa para el pequeño "asentir" del personaje al hablar."""
     escenas = sorted(cfg["escenas"], key=lambda s: s["inicio"])
     for i, sc in enumerate(escenas):
         sc["_fin"] = escenas[i + 1]["inicio"] if i + 1 < len(escenas) else dur
@@ -274,6 +318,8 @@ def render(base, cfg, dur, out):
             capas.append(dict(img=img, cx=x, piso=p.get("piso", PISO_Y), en=sc["inicio"], hasta=sc["_fin"],
                               zoom=sc.get("zoom", 0.04)))
     revisar_zonas(sprites, capas)
+    vida = cfg.get("vida", True)
+    habla = _pulsos_habla(words, int(math.ceil(dur * FPS)) + 1) if vida else None
 
     fondo = Image.new("RGB", (W, H), tuple(cfg.get("fondo", FONDO)))
     # sombra suave del "piso" para que el personaje no flote
@@ -287,18 +333,23 @@ def render(base, cfg, dur, out):
         for n in range(int(math.ceil(dur * FPS))):
             t = n / FPS
             fr = fondo.copy()
-            for c in capas:
+            for i, c in enumerate(capas):
                 if not (c["en"] <= t < c["hasta"]):
                     continue
                 dt = t - c["en"]
                 s, a = _escala_pop(dt)
                 s = min(s, 1.0) * (1 + c["zoom"] * dt / max(c["hasta"] - c["en"], 0.1))  # zoom lento de toda la escena
-                im = c["img"].resize((max(1, int(c["img"].width * s)), max(1, int(c["img"].height * s))), Image.BILINEAR)
                 fr.paste(sombra, (int(c["cx"] - 260), c["piso"] - 30), sombra)
+                if vida:
+                    # fase distinta por capa: en escenas de pareja no respiran sincronizados
+                    im, x0, y0 = _pose_animada(c["img"], c["cx"], c["piso"], s, t, i * 1.3, habla[n])
+                else:
+                    im = c["img"].resize((max(1, int(c["img"].width * s)), max(1, int(c["img"].height * s))), Image.BILINEAR)
+                    x0, y0 = int(c["cx"] - im.width / 2), int(c["piso"] - im.height)
                 if a < 255:
                     im = im.copy()
                     im.putalpha(im.getchannel("A").point(lambda v, a=a: v * a // 255))
-                fr.paste(im, (int(c["cx"] - im.width / 2), int(c["piso"] - im.height)), im)
+                fr.paste(im, (x0, y0), im)
             d = None
             for sp in sprites:
                 if not (sp["en"] <= t < sp["hasta"]):

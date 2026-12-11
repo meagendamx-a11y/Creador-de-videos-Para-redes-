@@ -124,6 +124,12 @@ Comando: `python3 produccion/editar.py contenido/<carpeta>/edicion.json` (el có
 
 **Escenas**
 - Cada escena puede llevar `pose`, `lado` (`izq`, `centro` o `der`), `x`, `alto` (alto en px, 820 por defecto), `espejo` y `zoom` (0.04 por defecto).
+- **Movimiento del personaje ("vida"), activo por defecto.** Se hace con código sobre la pose fija:
+  - respiración: estiramiento vertical de 1%, cada 3.4 s;
+  - vaivén: ±0.7°, cada 5.3 s;
+  - un "asentir" de 3 px al inicio de cada palabra.
+
+  Va con precisión de subpíxel para que no tiemble. Se apaga con `"vida": false`. Ajustes en las constantes `RESPIRA_*`, `VAIVEN_*` y `HABLA_*` de `produccion/collage.py`.
 - Para dos personajes en la misma escena se usa `"poses": [...]`.
 - **No usar `espejo`** si la pose trae texto o símbolos, porque saldrían al revés.
 

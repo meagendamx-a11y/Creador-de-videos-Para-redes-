@@ -254,7 +254,7 @@ def main(cfg_path):
         ass = tmp / "subs.ass"
         if modo == "collage":
             # v2: el video se dibuja con la biblioteca de poses + elementos del guion visual (produccion/collage.py)
-            collage.render(base, cfg, dur, media)
+            collage.render(base, cfg, dur, media, words)
             collage.construir_ass(cfg, words, dur, ass, ts, ass_color)
             video_fc = f"[0:v]setpts=PTS-STARTPTS,subtitles={ass}:fontsdir={FONT_DIR}[v];"
         else:
