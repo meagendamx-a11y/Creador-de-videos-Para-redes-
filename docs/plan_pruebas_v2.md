@@ -41,19 +41,20 @@
   - Si los remakes ganan, el formato v2 sirve.
   - Si pierden, el diseño v1 estaba aportando algo y la ronda 2 nos dirá si era el movimiento.
 
-## Ronda 2 · ¿Ayuda el movimiento? Poses fijas frente a animación de Gemini (6 videos nuevos)
-**Pregunta:** con el mismo diseño de pantalla, ¿el personaje animado rinde más que el fijo?
+## Ronda 2 · ¿Ayuda el movimiento? Las mismas 3 escenas, animadas con Gemini (3 videos)
+**Pregunta:** con el mismo audio, el mismo guion visual y el mismo diseño de pantalla, ¿el personaje animado rinde más que el fijo?
 
-- **6 guiones nuevos** de unos 60 s, con temas de la misma familia (pareja y emociones).
-  - **A, 3 videos:** collage con poses fijas.
-  - **B, 3 videos:** las mismas escenas, pero cada pose se reemplaza por un clip corto de Gemini con el personaje moviéndose.
-  - El título, la caja del gancho, los subtítulos, la voz y la música son iguales en A y en B. Solo cambia si el personaje se mueve.
+- **B:** los mismos 3 remakes de la ronda 1, pero cada pose fija se reemplaza por un clip corto de Gemini del personaje haciendo esa misma acción.
+- **Se comparan tres versiones del mismo audio:**
+  - el original v1, con clips de Gemini y diseño viejo;
+  - la versión A, de la ronda 1: collage con poses fijas;
+  - la versión B: collage con clips animados.
 - **Qué falta:**
-  - **Claude:** que el modo collage acepte un clip de video en lugar de una pose. Es un cambio pequeño en el editor y se prueba que la v1 no cambie.
-  - **Fundador:** generar en Gemini los clips de los 3 videos B, unos 4–5 clips por video.
-- **Costo:** los créditos de Gemini de esos clips.
+  - **Claude:** que el modo collage acepte `"clip"` en lugar de `"pose"` en una escena, y probar que la v1 no cambie.
+  - **Fundador:** generar 14 clips en Gemini (5 para el 014, 4 para el 013 y 5 para el 009). Claude escribe los prompts.
+- **Riesgo:** es el mismo audio por tercera vez. Quien ya lo vio puede deslizarlo, y eso castiga un poco a B. Por eso B se publica en el mismo orden que A (014, 013, 009) y se compara cada B con su A.
 - **Lectura:**
-  - Si B gana por mucho, el movimiento vale la pena y los clips se usan en las escenas clave.
+  - Si B gana por mucho, el movimiento vale la pena y se usan clips en las escenas clave.
   - Si empatan, nos quedamos con las poses fijas porque son gratis y más rápidas.
 
 ## Ronda 3 · Largo frente a corto y tipos de gancho (con el formato ganador)
@@ -63,10 +64,17 @@
 
 ---
 
-## Calendario aproximado
-| Semana | Qué pasa |
-|---|---|
-| 1 | Poses de Gemini → renderizar y publicar la ronda 1. Claude escribe los 6 guiones de la ronda 2 y prepara el editor. |
-| 2 | Clips de Gemini para los videos B → publicar la ronda 2 (alternando A y B). Se leen los 7 días de la ronda 1. |
-| 3 | Se leen los resultados de la ronda 2 → ronda 3 con el formato ganador. |
-| 4 | Análisis y escritura de la v3. |
+## Calendario: semana del 11 al 18 de diciembre de 2026
+| Día | Publicar | Claude | Fundador |
+|---|---|---|---|
+| Vie 11 | **A · 014** (peleas de pareja) | Ajusta los 3 remakes para que no salgan tarjetas grises y escribe los 14 prompts de clips | Publica el 014-A. Empieza las poses en Gemini |
+| Sáb 12 | **A · 013** (dormir con ruido) | Agrega clips al modo collage (con prueba de la v1). Revisa las poses nuevas y vuelve a renderizar | Publica. Genera los clips del 014-B (5) |
+| Dom 13 | **A · 009** (ir a terapia) | Arma el 014-B. Anota las 48 h del 014-A | Publica. Genera los clips del 013-B (4) y del 009-B (5) |
+| Lun 14 | **B · 014** | Arma el 013-B y el 009-B | Publica. Pasa las métricas a 48 h del 013-A |
+| Mar 15 | **B · 013** | Anota las métricas | Publica |
+| Mié 16 | **B · 009** | Anota las métricas | Publica |
+| Jue 17 | — | Escribe los 3 guiones nuevos de la ronda 3 | Pasa las métricas de los 6 videos |
+| Vie 18 | — | **Análisis**: original frente a A frente a B, todos a 48 h. Decisión sobre el formato | Revisa y decide |
+
+- El viernes 18 se decide con las **48 h**, porque es la única medida que tendrán los 6 videos. Las de 7 días se anotan la semana siguiente para confirmar.
+- Las poses son la misma biblioteca para A y para B. Si un día no están listas, se usan las provisionales y se anota en `metricas_v2.md`.

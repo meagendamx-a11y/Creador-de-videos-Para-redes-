@@ -3,7 +3,7 @@
 El orden lo acordó el fundador: personaje, luego voz, luego psicólogo responsable, luego guiones con retroalimentación, luego piloto, y al final publicación diaria conectada a las cuentas.
 
 ## ▶ Etapa actual: piloto del sistema v2 (desde el 11-dic-2026)
-Ver `docs/versiones.md`, `docs/sistema_v2.md` y **`docs/plan_pruebas_v2.md`** (rondas de prueba: 1 formato nuevo frente al viejo, 2 poses fijas frente a animación de Gemini, 3 largo frente a corto y ganchos).
+Ver `docs/versiones.md`, `docs/sistema_v2.md` y **`docs/plan_pruebas_v2.md`** (rondas de prueba: 1 formato nuevo frente al viejo, 2 las mismas escenas animadas con Gemini, 3 largo frente a corto y ganchos).
 - [x] Investigación de las cuentas constantes (informe 11) y diseño de la v2 con el fundador.
 - [x] Modo collage en el editor (`produccion/collage.py`). Los videos v1 salen idénticos (probado con PSNR).
 - [ ] Generar la biblioteca de poses en Gemini (`personaje/biblioteca_poses/PROMPTS_POSES.md`). El fundador genera y Claude revisa y guarda.
