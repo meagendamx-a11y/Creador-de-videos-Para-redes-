@@ -65,9 +65,9 @@ Idea del fundador: **cada video nuevo se publica en parejas**, para que el tema 
 ## Calendario: del jueves 10 al viernes 18 de diciembre de 2026
 | Día | Publicar | Claude | Fundador |
 |---|---|---|---|
-| Jue 10 | **Remake 014** (peleas de pareja) | Remakes listos con poses provisionales | Programa los 3 remakes |
-| Vie 11 | **Remake 013** (dormir con ruido) | Escribe los 2 guiones nuevos, con 2 ganchos cada uno, y los prompts de clips | Aprueba los guiones y genera las poses |
-| Sáb 12 | **Remake 009** (ir a terapia) | Agrega clips al modo collage (con prueba de la v1). Anota las 48 h del 014 | Graba las voces y genera los clips del guion 1 |
+| Jue 10 | — | Lote 1 de poses (12) indicado en `PROMPTS_POSES.md`. Al recibirlas: revisar, guardar y volver a renderizar los 3 remakes | **Genera el lote 1 en Gemini** (las provisionales se ven borrosas) |
+| Vie 11 | **Remake 014** (peleas de pareja) | Escribe los 2 guiones nuevos, con 2 ganchos cada uno, y los prompts de clips | Aprueba los guiones y genera las poses |
+| Sáb 12 | **Remake 013** + **Remake 009** (mañana y tarde) | Agrega clips al modo collage (con prueba de la v1). Anota las 48 h del 014 | Graba las voces y genera los clips del guion 1 |
 | Dom 13 | **Nuevo 1 · fijo** (mañana) + **Nuevo 1 · animado** (tarde) | Renderiza y anota las métricas | Publica |
 | Lun 14 | **Nuevo 1 · gancho B** (fijo) | Renderiza el guion 2 | Genera los clips del guion 2 |
 | Mar 15 | **Nuevo 2 · animado** (mañana) + **Nuevo 2 · fijo** (tarde) | Anota las métricas | Publica |
@@ -76,4 +76,4 @@ Idea del fundador: **cada video nuevo se publica en parejas**, para que el tema 
 | Vie 18 | — | **Análisis:** remakes frente a originales, fijo frente a animado, gancho A frente a gancho B | Decide el formato y los ganchos |
 
 - El viernes 18 se decide con las **48 h**, porque es la única medida que tendrán todos los videos. Las de 7 días se anotan la semana siguiente para confirmar.
-- Las poses son la misma biblioteca para A y para B. Si un día no están listas, se usan las provisionales y se anota en `metricas_v2.md`.
+- **Ajuste del 10-dic:** los remakes no se publican con las poses provisionales, porque son recortes de unos 200 px y se ven borrosos (el fundador los rechazó). Se espera el lote 1 de Gemini y el calendario se recorre un día; el 013 y el 009 salen juntos el sábado.

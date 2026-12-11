@@ -8,6 +8,26 @@
 3. Pega primero la **ficha** (sección 1) y luego, una por una, las líneas de pose (secciones 2 y 3): **una imagen por pose**.
 4. Descárgalas y pásamelas. Yo reviso cada una contra los rasgos canónicos y las guardo con su nombre en `observadora/`, `observador/` o `pareja/`.
 
+## ▶ Lote 1: primero estas 12 (las necesitan los 3 remakes)
+Las poses provisionales son recortes de unos 200 px y se ven borrosas en el video. Estas 12 las reemplazan y además dejan las escenas como se diseñaron (pareja discutiendo, abrazo, acostada…):
+
+- **La Observadora:**
+  - 02 pensativa
+  - 04 escribiendo
+  - 05 ajá
+  - 06 preocupada
+  - 10 respira
+  - 11 explica
+  - 18 acostada
+  - 19 lupa
+  - 20 sentada en banco
+- **El Observador:** 24 brazos cruzados.
+- **Pareja:**
+  - 27 abrazo
+  - 28 discuten
+
+Pide cada imagen **lo más grande posible** (vertical, al menos 1024 px de alto). Si Gemini la entrega pequeña, se vuelve a pedir.
+
 **Se descarta la imagen si:**
 - los ojos están unidos por una línea, o hay nariz o pestañas marcadas;
 - cambian las proporciones o el grosor de línea;

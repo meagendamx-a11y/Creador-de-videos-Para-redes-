@@ -6,7 +6,7 @@
 | Audio | El mismo del original (`../013_ruido_para_dormir/assets/voz.mp3`) |
 | Formato | Corto · collage v2 · voz desde el cuadro 0 |
 | Gancho en pantalla | "¿No duermes sin un ruidito de fondo?" |
-| Estado | ✅ Listo para publicar (poses provisionales de nuestras hojas de referencia) · **se publica el Vie 11-dic** |
+| Estado | ⏳ Espera el lote 1 de poses de Gemini: las provisionales se ven borrosas. Con las poses nuevas se vuelve a renderizar |
 
 > ⚠ El audio original dice "No es manía: es tu forma de sentirte seguro", que se parece a la muletilla prohibida "no es X, es Y". Se deja igual para que la prueba sea limpia (mismo audio). En la versión larga v2 se reescribe.
 
@@ -14,7 +14,7 @@
 Es un **remake** de un Short que ya se publicó en v1: tiene **el mismo audio** y el **formato v2 (collage)**. Así comparamos solo el formato y el primer cuadro, porque el guion y la voz no cambian. El diseño del experimento está en `docs/sistema_v2.md` §9.1.
 
 ## Antes de publicar
-- [x] Sin tarjetas grises: todas las escenas usan poses provisionales (anotarlo en `metricas_v2.md`).
+- [ ] Cambiar las poses provisionales (borrosas) por el lote 1 de Gemini (`personaje/biblioteca_poses/PROMPTS_POSES.md`) y volver a renderizar.
 - [ ] Firma del psicólogo responsable (nombre y cédula): ⏳ pendiente. Mientras tanto se publica como los v1, sin línea de revisión.
 - [ ] Publicar como **Short nuevo**, sin borrar el original, a una hora parecida a la del original.
 - [ ] Anotar las métricas a las 48 h y a los 7 días en `contenido/metricas_v2.md`.
