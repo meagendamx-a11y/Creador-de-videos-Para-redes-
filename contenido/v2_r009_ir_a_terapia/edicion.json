@@ -1,0 +1,115 @@
+{
+  "modo": "collage",
+  "voz": "../009_terapia_mas_que_hablar/assets/voz.mp3",
+  "musica": "../../audio/musica/calm_piano_drift.mp3",
+  "volumen_musica_db": -18,
+  "titulo": "Ir a terapia",
+  "manual": "(manual para quien cree que solo es hablar)",
+  "gancho": "¿Ir a terapia es solo hablar?",
+  "gancho_hasta": 3.5,
+  "resaltar": [
+    "emociones",
+    "patrones",
+    "creencias",
+    "recursos",
+    "herramientas",
+    "calma"
+  ],
+  "escenas": [
+    {
+      "inicio": 0,
+      "pose": "observadora/20_sentada_banco",
+      "alto": 720,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "emoji": "💬",
+          "tam": 130,
+          "x": 800,
+          "y": 760,
+          "en": 1.2
+        }
+      ]
+    },
+    {
+      "inicio": 3.6,
+      "pose": "observadora/11_explica",
+      "lado": "izq",
+      "alto": 760,
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "tus emociones",
+            "tus patrones",
+            "tus creencias"
+          ],
+          "x": 500,
+          "y": 760,
+          "tiempos": [
+            7.4,
+            9.1,
+            11.4
+          ],
+          "tam": 48
+        }
+      ]
+    },
+    {
+      "inicio": 13.3,
+      "pose": "observadora/19_lupa",
+      "lado": "izq",
+      "alto": 720,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "texto": "lo que ya\nhaces bien",
+          "tam": 52,
+          "x": 740,
+          "y": 820,
+          "en": 16.8,
+          "subrayar": true
+        },
+        {
+          "tipo": "emoji",
+          "emoji": "✨",
+          "tam": 100,
+          "x": 740,
+          "y": 1060,
+          "en": 17.2
+        }
+      ]
+    },
+    {
+      "inicio": 18.1,
+      "pose": "observadora/04_escribiendo",
+      "lado": "izq",
+      "alto": 720,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "emoji": "🧰",
+          "tam": 170,
+          "x": 740,
+          "y": 900,
+          "en": 19.1
+        }
+      ]
+    },
+    {
+      "inicio": 21.0,
+      "pose": "observadora/10_respira",
+      "alto": 680,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "emoji": "🤝",
+          "tam": 140,
+          "x": 820,
+          "y": 760,
+          "en": 24.6
+        }
+      ]
+    }
+  ]
+}

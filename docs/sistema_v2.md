@@ -168,6 +168,21 @@ Comando: `python3 produccion/editar.py contenido/<carpeta>/edicion.json` (el có
   - **género y edad de la audiencia**, para confirmar el público femenino.
 - **Cierre del piloto:** se analizan los datos, se decide qué se queda y qué se cambia, y se escribe la **v3** en `docs/versiones.md`.
 
+### 9.1 Primera prueba: remakes de Shorts v1 con el mismo audio (desde el 11-dic-2026)
+- **Qué es:** se toman los 3 Shorts v1 con más vistas (014, 013 y 009) y se rehacen en collage v2 **con el mismo audio**. Las carpetas son `contenido/v2_r014_…`, `v2_r013_…` y `v2_r009_…`.
+- **Por qué con el mismo audio:** así solo cambia el formato (fondo claro, collage, caja del gancho, subtítulos arriba, voz desde el cuadro 0). Si el remake rinde más, sabemos que fue por el formato y no por el guion.
+- **Cómo se publica:**
+  - como Short nuevo, sin borrar el original;
+  - a una hora parecida a la del original;
+  - con la palabra clave al inicio del título.
+- **Qué se compara** con el original, a las 48 h y a los 7 días:
+  - vistas;
+  - **% de vistas frente a deslizados** (Studio → Analytics del Short), que mide el primer cuadro;
+  - % visto promedio;
+  - guardados y compartidos.
+- **Qué falta para publicarlos:** las poses de Gemini. Mientras tanto, los videos usan recortes provisionales (`personaje/biblioteca_poses/_provisional/`) y tarjetas grises para las poses pendientes.
+- **Después:** los videos largos (55–75 s) con guiones nuevos son la segunda parte del piloto. Estos remakes son cortos porque el audio original es corto.
+
 ## 10. Riesgos y cómo los cuidamos
 | Riesgo | Mitigación |
 |---|---|

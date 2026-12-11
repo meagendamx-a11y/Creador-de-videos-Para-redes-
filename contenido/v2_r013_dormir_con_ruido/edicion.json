@@ -1,0 +1,113 @@
+{
+  "modo": "collage",
+  "voz": "../013_ruido_para_dormir/assets/voz.mp3",
+  "musica": "../../audio/musica/calma_suave.mp3",
+  "volumen_musica_db": -18,
+  "titulo": "Dormir con ruido",
+  "manual": "(manual para quien no duerme sin ventilador)",
+  "gancho": "¿No duermes sin un ruidito de fondo?",
+  "gancho_hasta": 3.5,
+  "resaltar": [
+    "constante",
+    "repentinos",
+    "predecible",
+    "seguro"
+  ],
+  "escenas": [
+    {
+      "inicio": 0,
+      "pose": "observadora/18_acostada",
+      "alto": 520,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "emoji": "🌀",
+          "tam": 150,
+          "x": 800,
+          "y": 800,
+          "en": 1.1
+        },
+        {
+          "tipo": "emoji",
+          "emoji": "🌙",
+          "tam": 110,
+          "x": 260,
+          "y": 760,
+          "en": 0.3
+        }
+      ]
+    },
+    {
+      "inicio": 3.6,
+      "pose": "observadora/02_pensativa",
+      "lado": "izq",
+      "alto": 720,
+      "elementos": [
+        {
+          "tipo": "lista",
+          "items": [
+            "portazo",
+            "perro",
+            "claxon"
+          ],
+          "x": 600,
+          "y": 740,
+          "tiempos": [
+            5.3,
+            5.6,
+            5.9
+          ],
+          "tam": 52
+        },
+        {
+          "tipo": "texto",
+          "texto": "lo constante\ntapa lo repentino",
+          "tam": 46,
+          "x": 700,
+          "y": 1180,
+          "en": 6.3,
+          "color": "acento"
+        }
+      ]
+    },
+    {
+      "inicio": 7.4,
+      "pose": "observadora/05_aja",
+      "alto": 760,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "emoji": "🧠",
+          "tam": 130,
+          "x": 820,
+          "y": 760,
+          "en": 7.9
+        },
+        {
+          "tipo": "texto",
+          "texto": "predecible\n= tranquilo",
+          "tam": 46,
+          "x": 260,
+          "y": 800,
+          "en": 8.5,
+          "subrayar": true
+        }
+      ]
+    },
+    {
+      "inicio": 9.6,
+      "pose": "observadora/10_respira",
+      "alto": 680,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "emoji": "😴",
+          "tam": 140,
+          "x": 800,
+          "y": 760,
+          "en": 11.0
+        }
+      ]
+    }
+  ]
+}

@@ -8,7 +8,11 @@ Manual: `docs/sistema_v2.md`. Cada carpeta v2 lleva `guion.md` (voz, guion visua
 
 | # | Tema | Formato | Gancho | Audio | Video final |
 |---|---|---|---|---|---|
-| — | (pendiente: primero hay que generar la biblioteca de poses) | | | | |
+| v2_r014 | Peleas de pareja (remake del 014) | corto, 19 s | 3 · situación | el del 014 | 🧪 vista previa (poses provisionales) |
+| v2_r013 | Dormir con ruido (remake del 013) | corto, 15 s | 1 · pregunta | el del 013 | 🧪 vista previa (poses provisionales) |
+| v2_r009 | Ir a terapia (remake del 009) | corto, 28 s | 1 · pregunta | el del 009 | 🧪 vista previa (poses provisionales) |
+
+Los remakes `v2_r…` usan el mismo audio del Short v1 para medir solo el efecto del formato (ver `docs/sistema_v2.md` §9.1).
 
 ## v1 (nov–dic 2026): clips de Gemini con El Observador
 | # | Tema | Duración | Audio | Clips | Video final |
@@ -35,8 +39,9 @@ Pendiente general: el nombre y la cédula del psicólogo para las descripciones.
 Temas descartados por el fundador: autismo en mujeres (delicado), primera sesión de terapia (no convenció el enfoque), personas que piden perdón por todo.
 
 ## Siguiente paso (v2, 11-dic-2026)
-1. El fundador genera la biblioteca de poses en Gemini (`personaje/biblioteca_poses/PROMPTS_POSES.md`). Claude las revisa y las guarda.
-2. Primer video largo v2 y primer corto, para aprobar el look.
-3. Piloto de 10–15 videos con métricas en `metricas_v2.md`.
+1. El fundador revisa los 3 remakes (vista previa) y aprueba o corrige el look.
+2. El fundador genera la biblioteca de poses en Gemini (`personaje/biblioteca_poses/PROMPTS_POSES.md`). Claude las revisa, las guarda y vuelve a renderizar los remakes.
+3. Se publican los remakes y se miden contra el original (`metricas_v2.md`). Mientras tanto: el primer video largo v2 con guion nuevo.
+4. Piloto de 10–15 videos con métricas en `metricas_v2.md`.
 
 *Pendientes v1 que siguen disponibles si el fundador los pide: 007 (TDAH) y el guion 4 ("callarte cuando algo te duele", que en v2 conviene rehacer como video largo).*

@@ -7,7 +7,10 @@ Ver `docs/versiones.md` y `docs/sistema_v2.md`.
 - [x] Investigación de las cuentas constantes (informe 11) y diseño de la v2 con el fundador.
 - [x] Modo collage en el editor (`produccion/collage.py`). Los videos v1 salen idénticos (probado con PSNR).
 - [ ] Generar la biblioteca de poses en Gemini (`personaje/biblioteca_poses/PROMPTS_POSES.md`). El fundador genera y Claude revisa y guarda.
-- [ ] Primer video v2 de prueba (largo) y primer corto. El fundador aprueba el look.
+- [x] Análisis de captions.ai (informe 12) y de las métricas v1 de YouTube (se estancan en ≈1.2–1.4 mil).
+- [x] Remakes v2 de los Shorts 014, 013 y 009 con el mismo audio (vista previa con poses provisionales). Ver `docs/sistema_v2.md` §9.1.
+- [ ] El fundador aprueba el look de los remakes, se renderizan con las poses de Gemini, se publican y se miden contra el original.
+- [ ] Primer video v2 largo (55–75 s) con guion nuevo.
 - [ ] 10–15 videos del piloto (mitad largos y mitad cortos), con métricas en `contenido/metricas_v2.md` a las 48 h y a los 7 días.
 - [ ] Análisis del piloto y versión v3 en `docs/versiones.md`.
 - [ ] Pendientes que siguen abiertos: nombre y cédula del psicólogo; métricas reales de los videos v1 para compararlos.

@@ -9,6 +9,14 @@ biblioteca_poses/
   observador/01_neutral.png … 06_explica.png
   pareja/01_abrazo.png … 04_espalda_con_espalda.png
 ```
+Además existe `_provisional/`: son recortes de nuestras hojas de referencia, solo para vistas previas. No se publican con ellas.
+
+**Orden en que el editor busca una pose:**
+1. la carpeta del video;
+2. `biblioteca_poses/`;
+3. `biblioteca_poses/_provisional/`;
+4. si no la encuentra, dibuja una **tarjeta gris "pose pendiente"** y avisa en la consola.
+
 En `edicion.json` se llaman sin la extensión: `"pose": "observadora/03_telefono"`.
 
 ## Reglas
@@ -25,3 +33,7 @@ En `edicion.json` se llaman sin la extensión: `"pose": "observadora/03_telefono
 | La Observadora | 0 | 20 |
 | El Observador | 0 | 6 |
 | Pareja | 0 | 4 |
+
+Provisionales, solo para vista previa:
+- observadora: 02, 04, 05, 06, 10 y 19
+- observador: 02 y 05

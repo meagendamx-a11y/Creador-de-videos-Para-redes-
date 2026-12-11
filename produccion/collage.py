@@ -64,13 +64,34 @@ def _quitar_fondo(img):
 _cache_poses = {}
 
 
+def _tarjeta_pendiente(nombre):
+    """Silueta gris con el nombre de la pose que falta: permite revisar ritmo y composición antes de tener la pose."""
+    im = Image.new("RGBA", (420, 760), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    d.ellipse((130, 20, 290, 180), fill=(225, 222, 216, 255))
+    d.rounded_rectangle((90, 190, 330, 740), radius=90, fill=(225, 222, 216, 255))
+    d.multiline_text((210, 470), "pose\npendiente\n" + nombre.split("/")[-1], font=_font(30, "Bold"),
+                     fill=(130, 125, 118), anchor="mm", align="center", spacing=6)
+    return im
+
+
 def cargar_pose(nombre, base):
     """nombre = "observadora/02_pensativa" (biblioteca) o ruta relativa a la carpeta del video ("assets/x.png")."""
     if nombre in _cache_poses:
         return _cache_poses[nombre]
-    p = base / nombre if (base / nombre).exists() else POSES_DIR / (nombre if nombre.endswith(".png") else nombre + ".png")
-    if not p.exists():
-        raise FileNotFoundError(f"No existe la pose: {p}")
+    archivo = nombre if nombre.endswith(".png") else nombre + ".png"
+    # Orden de búsqueda: carpeta del video → biblioteca definitiva → _provisional (recortes de nuestras hojas de
+    # referencia mientras Gemini genera la definitiva). Así un video se re-renderiza solo con la pose buena cuando llega.
+    for p in (base / nombre, POSES_DIR / archivo, POSES_DIR / "_provisional" / archivo):
+        if p.exists():
+            break
+    else:
+        print(f"  ⚠ pose pendiente: {nombre} (se dibuja una tarjeta en su lugar)")
+        img = _tarjeta_pendiente(nombre)
+        _cache_poses[nombre] = img
+        return img
+    if "_provisional" in p.parts:
+        print(f"  · pose provisional: {nombre}")
     img = Image.open(p)
     if img.mode != "RGBA" or img.getextrema()[3][0] == 255:  # sin transparencia real: quitar el fondo blanco
         img = _quitar_fondo(img)

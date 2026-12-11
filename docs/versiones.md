@@ -31,7 +31,15 @@ Cuando un documento de reglas cambia, la versión anterior queda aquí resumida 
 - ❌ **La pausa de 0.6 s va en contra de la evidencia:** todas las cuentas constantes arrancan hablando en el cuadro 0.
 - ❌ **El primer cuadro tenía el título pequeño.** La prueba del 015 con caja de gancho grande se ve mucho más fuerte.
 - ❌ **La regla de "un cambio cada 1.5–2 s" y las palabras clave gigantes no se sostienen:** las cuentas que mejor rinden tienen pocos cortes y subtítulos pequeños, y las palabras gigantes tapaban el dibujo.
-- ❓ **Métricas reales de la v1:** pendientes. El fundador las comparte cuando estén publicados, y las anotamos aquí para comparar con la v2.
+- ⚠️ **Métricas reales de la v1 (YouTube Shorts, al 11-dic-2026):**
+  - 014: 1,403 vistas
+  - 010: 1,287
+  - 013: 1,259
+  - 009: 1,254
+  - 012: ≈1,200
+  - 008: 420
+
+  Todos tienen 0 comentarios. **Se estancan en ≈1.2–1.4 mil sin importar el tema**: ninguno pasó del grupo de prueba inicial. Faltan la retención y el "vistas vs. deslizados" para saber si falla el primer cuadro o el resto del video. Detalle en `contenido/metricas_v2.md`.
 
 ### Por qué cambiamos
 La investigación de diciembre (informes 08–11) midió **qué cuentas rinden parejo** y cómo están hechas: 60–75 s, un mundo visual fijo, voz desde el segundo 0, collage o movimiento continuo y un guion que te nombra.

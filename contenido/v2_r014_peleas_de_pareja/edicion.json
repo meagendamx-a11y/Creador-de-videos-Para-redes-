@@ -1,0 +1,134 @@
+{
+  "modo": "collage",
+  "voz": "../014_apego_en_discusion/assets/voz.mp3",
+  "musica": "../../audio/musica/calma_suave.mp3",
+  "volumen_musica_db": -18,
+  "titulo": "Peleas de pareja",
+  "manual": "(manual para cuando uno persigue y el otro huye)",
+  "gancho": "¿Hablarlo ya o irte un rato?",
+  "gancho_hasta": 4.0,
+  "resaltar": [
+    "pierde",
+    "explotar",
+    "salvo",
+    "veinte",
+    "minutos",
+    "regreso"
+  ],
+  "escenas": [
+    {
+      "inicio": 0,
+      "pose": "pareja/02_discuten",
+      "alto": 760,
+      "elementos": [
+        {
+          "tipo": "emoji",
+          "emoji": "💬",
+          "tam": 130,
+          "x": 230,
+          "y": 760,
+          "en": 1.0
+        },
+        {
+          "tipo": "emoji",
+          "emoji": "🚪",
+          "tam": 130,
+          "x": 850,
+          "y": 760,
+          "en": 2.8
+        }
+      ]
+    },
+    {
+      "inicio": 4.4,
+      "pose": "observadora/06_preocupada",
+      "lado": "izq",
+      "alto": 760,
+      "elementos": [
+        {
+          "tipo": "globo",
+          "texto": "¿y si se va\ny ya no vuelve?",
+          "x": 715,
+          "y": 780,
+          "en": 5.0
+        },
+        {
+          "tipo": "emoji",
+          "emoji": "💔",
+          "tam": 130,
+          "x": 760,
+          "y": 1050,
+          "en": 7.1
+        }
+      ]
+    },
+    {
+      "inicio": 8.1,
+      "pose": "observador/04_brazos_cruzados",
+      "lado": "der",
+      "alto": 760,
+      "elementos": [
+        {
+          "tipo": "globo",
+          "texto": "si me quedo,\nexploto",
+          "x": 310,
+          "y": 780,
+          "en": 8.6,
+          "cola": "der"
+        },
+        {
+          "tipo": "emoji",
+          "emoji": "🌋",
+          "tam": 130,
+          "x": 300,
+          "y": 1060,
+          "en": 10.6
+        }
+      ]
+    },
+    {
+      "inicio": 11.8,
+      "pose": "pareja/01_abrazo",
+      "alto": 760,
+      "elementos": [
+        {
+          "tipo": "texto",
+          "texto": "mismo miedo,\nmismo deseo",
+          "tam": 50,
+          "x": 540,
+          "y": 735,
+          "en": 12.4,
+          "subrayar": true
+        }
+      ]
+    },
+    {
+      "inicio": 14.8,
+      "pose": "observadora/04_escribiendo",
+      "lado": "izq",
+      "alto": 720,
+      "elementos": [
+        {
+          "tipo": "chat",
+          "mensajes": [
+            {
+              "de": "yo",
+              "texto": "necesito 20 min\ny luego regreso\na hablar"
+            }
+          ],
+          "x": 740,
+          "y": 1020,
+          "en": 15.9
+        },
+        {
+          "tipo": "emoji",
+          "emoji": "⏱️",
+          "tam": 110,
+          "x": 860,
+          "y": 725,
+          "en": 16.6
+        }
+      ]
+    }
+  ]
+}
