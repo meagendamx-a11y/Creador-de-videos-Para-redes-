@@ -16,7 +16,7 @@
 3. `docs/decisiones.md`: lo ya decidido. No lo reabras sin una razón nueva.
 4. `docs/reglas_contenido.md`: reglas obligatorias para todo guion o video.
 5. `docs/formula_guion.md`: cómo escribir guion, gancho y guion visual (v2).
-6. `docs/plan_de_trabajo.md`: en qué etapa vamos.
+6. `docs/plan_de_trabajo.md` y `docs/plan_pruebas_v2.md`: en qué etapa y en qué ronda de pruebas vamos.
 7. Evidencia: `investigacion/00_SINTESIS.md` y los informes 08–11 (el 11 es la base de la v2).
 
 ## Cómo evoluciona el sistema
