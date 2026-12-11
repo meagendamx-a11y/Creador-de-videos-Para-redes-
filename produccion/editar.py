@@ -5,13 +5,18 @@ Uso:  python3 produccion/editar.py contenido/001_xxx/edicion.json
 
 Pasos:
  1) Transcribe la voz (faster-whisper, local) para tener los tiempos de cada palabra.
- 2) Arma cada escena (clip de Gemini recortado a 4:5, o un marcador de posición si falta).
+ 2) Arma el video:
+    - modo "clips" (v1, predeterminado): cada escena es un clip de Gemini recortado (o un marcador si falta);
+    - modo "collage" (v2): poses de la biblioteca + stickers/flechas/globos/listas (produccion/collage.py).
  3) Compone el fondo de marca, títulos por sección y subtítulos palabra a palabra (ASS/libass).
  4) Mezcla la voz con música de fondo que baja sola cuando hay voz (sidechain).
 Todo es local y gratuito (ffmpeg + faster-whisper).
 """
 import json, os, subprocess, sys, tempfile
 from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import collage  # noqa: E402  (formato v2)
 
 ROOT = Path(__file__).resolve().parent.parent
 FONT_DIR = ROOT / "produccion" / "fuentes"
@@ -186,6 +191,34 @@ def escena(base, s, d, out, tmp):
              "-c:v", "libx264", "-pix_fmt", "yuv420p", str(out)])
 
 
+def componer_clips(base, cfg, dur, tmp, media):
+    """v1: arma el video a partir de los clips de Gemini por sección (recortes, velocidad, fundidos)."""
+    partes = []
+    secs = cfg["secciones"]
+    # "fundido": segundos de transición suave entre tomas. Cada tramo (menos el último) se alarga ese tiempo
+    # y se encima con el siguiente, así los cortes siguen cayendo en el mismo "inicio" de cada sección.
+    fundido = float(cfg.get("fundido", 0))
+    for i, s in enumerate(secs):
+        end = secs[i + 1]["inicio"] if i + 1 < len(secs) else dur
+        extra = fundido if i + 1 < len(secs) else 0
+        p = tmp / f"s{i:02d}.mp4"
+        escena(base, s, end - s["inicio"] + extra, p, tmp)
+        partes.append(p)
+    if fundido > 0 and len(partes) > 1:
+        ins = [a for p in partes for a in ("-i", str(p))]
+        chain, prev = [], "[0:v]"
+        for k in range(1, len(partes)):
+            lbl = f"[x{k}]" if k + 1 < len(partes) else "[v]"
+            chain.append(f"{prev}[{k}:v]xfade=transition=fade:duration={fundido}:offset={secs[k]['inicio']:.3f}{lbl}")
+            prev = lbl
+        run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(chain), "-map", "[v]",
+             "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", "30", str(media)])
+    else:
+        lista = tmp / "lista.txt"
+        lista.write_text("".join(f"file '{p}'\n" for p in partes))
+        run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", str(media)])
+
+
 def main(cfg_path):
     cfg_path = Path(cfg_path).resolve()
     base = cfg_path.parent
@@ -196,54 +229,47 @@ def main(cfg_path):
         words[int(idx)]["w"] = rep
     dur = float(subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(voz)],
                                check=True, capture_output=True, text=True).stdout) + 0.8
-    # Pausa inicial: quien llega haciendo scroll ve primero la imagen y el título; la voz entra después.
+    # Pausa inicial (v1, desde el 006): la voz entraba 0.6 s después. En v2 (modo "collage") la voz arranca en el
+    # cuadro 0, como todas las cuentas constantes que analizamos (investigacion/11). Los videos v1 no cambian.
     # Se desplazan la voz, los subtítulos y los cortes de escena (la primera escena se alarga).
-    pausa = float(cfg.get("pausa_inicial", 0.6))  # regla del canal desde el 006
+    modo = cfg.get("modo", "clips")
+    pausa = float(cfg.get("pausa_inicial", 0.0 if modo == "collage" else 0.6))
     if pausa > 0:
         words = [dict(w, s=w["s"] + pausa, e=w["e"] + pausa) for w in words]
-        cfg["secciones"] = [dict(s, inicio=s["inicio"] + pausa) if i else s for i, s in enumerate(cfg["secciones"])]
+        cfg["secciones"] = [dict(s, inicio=s["inicio"] + pausa) if i else s for i, s in enumerate(cfg.get("secciones", []))]
         cfg["titulos_extra"] = [dict(t, inicio=t["inicio"] + pausa) for t in cfg.get("titulos_extra", [])]
+        if modo == "collage":
+            cfg["escenas"] = [dict(s, inicio=s["inicio"] + pausa if i else 0) for i, s in enumerate(cfg["escenas"])]
+            for s in cfg["escenas"]:
+                for e in s.get("elementos", []):
+                    if "en" in e:
+                        e["en"] += pausa
+            cfg["gancho_hasta"] = float(cfg.get("gancho_hasta", 3.0)) + pausa
         dur += pausa
     out_dir = base / "render"
     out_dir.mkdir(exist_ok=True)
     with tempfile.TemporaryDirectory() as tmp:
         tmp = Path(tmp)
-        partes = []
-        secs = cfg["secciones"]
-        # "fundido": segundos de transición suave entre tomas. Cada tramo (menos el último) se alarga ese tiempo
-        # y se encima con el siguiente, así los cortes siguen cayendo en el mismo "inicio" de cada sección.
-        fundido = float(cfg.get("fundido", 0))
-        for i, s in enumerate(secs):
-            end = secs[i + 1]["inicio"] if i + 1 < len(secs) else dur
-            extra = fundido if i + 1 < len(secs) else 0
-            p = tmp / f"s{i:02d}.mp4"
-            escena(base, s, end - s["inicio"] + extra, p, tmp)
-            partes.append(p)
         media = tmp / "media.mp4"
-        if fundido > 0 and len(partes) > 1:
-            ins = [a for p in partes for a in ("-i", str(p))]
-            chain, prev = [], "[0:v]"
-            for k in range(1, len(partes)):
-                lbl = f"[x{k}]" if k + 1 < len(partes) else "[v]"
-                chain.append(f"{prev}[{k}:v]xfade=transition=fade:duration={fundido}:offset={secs[k]['inicio']:.3f}{lbl}")
-                prev = lbl
-            run(["ffmpeg", "-v", "error", "-y", *ins, "-filter_complex", ";".join(chain), "-map", "[v]",
-                 "-c:v", "libx264", "-pix_fmt", "yuv420p", "-r", "30", str(media)])
-        else:
-            lista = tmp / "lista.txt"
-            lista.write_text("".join(f"file '{p}'\n" for p in partes))
-            run(["ffmpeg", "-v", "error", "-y", "-f", "concat", "-safe", "0", "-i", str(lista), "-c", "copy", str(media)])
         ass = tmp / "subs.ass"
-        construir_ass(cfg, words, dur, ass)
+        if modo == "collage":
+            # v2: el video se dibuja con la biblioteca de poses + elementos del guion visual (produccion/collage.py)
+            collage.render(base, cfg, dur, media)
+            collage.construir_ass(cfg, words, dur, ass, ts, ass_color)
+            video_fc = f"[0:v]setpts=PTS-STARTPTS,subtitles={ass}:fontsdir={FONT_DIR}[v];"
+        else:
+            componer_clips(base, cfg, dur, tmp, media)
+            construir_ass(cfg, words, dur, ass)
+            # El personaje suele quedar muy abajo en los clips: se sube la imagen nítida "subir_px"
+            # (se recorta el cielo/pared vacíos de arriba) y abajo queda una copia desenfocada donde van los subtítulos.
+            up = cfg.get("subir_px", 340)
+            video_fc = (f"[0:v]setpts=PTS-STARTPTS,split=2[m][b];"
+                        f"[b]boxblur=40:2,eq=brightness=-0.08[bg];"
+                        f"[bg][m]overlay=0:{-up}:shortest=1,"
+                        f"subtitles={ass}:fontsdir={FONT_DIR}[v];")
         final = out_dir / f"{base.name}_vertical.mp4"
         mv = cfg.get("volumen_musica_db", -20)
-        # El personaje suele quedar muy abajo en los clips: se sube la imagen nítida "subir_px"
-        # (se recorta el cielo/pared vacíos de arriba) y abajo queda una copia desenfocada donde van los subtítulos.
-        up = cfg.get("subir_px", 340)
-        fc = (f"[0:v]setpts=PTS-STARTPTS,split=2[m][b];"
-              f"[b]boxblur=40:2,eq=brightness=-0.08[bg];"
-              f"[bg][m]overlay=0:{-up}:shortest=1,"
-              f"subtitles={ass}:fontsdir={FONT_DIR}[v];"
+        fc = (video_fc +
               f"[2:a]volume={mv}dB,afade=t=out:st={dur - 2:.2f}:d=2[mus];"
               f"[1:a]adelay={int(pausa * 1000)}:all=1,asplit=2[voz][sc];"
               f"[mus][sc]sidechaincompress=threshold=0.03:ratio=6:attack=20:release=400[duck];"

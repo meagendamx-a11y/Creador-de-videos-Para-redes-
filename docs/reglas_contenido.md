@@ -33,10 +33,11 @@ Todo guion o video se revisa con esta lista antes de publicarse. Las fuentes de 
 - [ ] Pedir el panel de "Fuente de salud" de YouTube cuando el psicólogo responsable esté definido.
 - [ ] Promoción de citas: verificar con un abogado si aplica el aviso de publicidad de COFEPRIS.
 
-## 5. Formato
-- [ ] Desde el 013: títulos de arriba en **estilo limpio** (blanco con contorno, sin caja amarilla) y subtítulos **subidos** (`subs_margen` ≈ 470) para que no los tapen los botones y el texto de TikTok/IG/Shorts en la parte de abajo.
-- [ ] **Medio segundo de pausa al inicio** (0.6 s) antes de que entre la voz, para quien llega haciendo scroll. El editor lo aplica por defecto (`pausa_inicial`); los videos 001–005 quedaron sin pausa (`pausa_inicial: 0`).
-- [ ] Subtítulos siempre, con la palabra clave resaltada.
-- [ ] La idea principal en pantalla desde el primer cuadro. No empezar con "Hola, soy…".
-- [ ] En TikTok no hacer "Parte 2". Hacer episodios que se entiendan solos. En los carruseles de Instagram las series sí funcionan.
-- [ ] El mismo personaje, con el mismo modelo, en todos los videos.
+## 5. Formato (v2 · detalle en `docs/sistema_v2.md`)
+- [ ] **La voz arranca en el cuadro 0.** En los primeros 3 s, el título con el tema y la pregunta gancho ya están en pantalla. No empezar con "Hola, soy…".
+- [ ] Subtítulos siempre (karaoke suave, arriba, bajo el título), con la palabra clave resaltada.
+- [ ] Nada importante en las zonas de la app: y < 190, x > 940 entre y 820–1590, y > 1590. El editor avisa.
+- [ ] La Observadora es la protagonista y El Observador aparece en pareja, siempre con poses de la biblioteca (`personaje/biblioteca_poses/`).
+- [ ] Episodios que se entiendan solos. Se puede numerar una serie (por ejemplo, "Apego 1/5"), pero sin depender de haber visto la parte anterior.
+- [ ] Composición y elementos distintos en cada video, para evitar contenido repetitivo de plantilla (§4).
+- [ ] Videos v1 (001–016): conservan su formato (pausa de 0.6 s, títulos limpios, subtítulos abajo). No se re-editan salvo que se pida.

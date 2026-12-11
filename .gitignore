@@ -6,3 +6,6 @@ investigacion/referencias_visuales/01_panel_miniaturas_top_vs_low.jpg
 investigacion/referencias_visuales/apify_tiktok/
 investigacion/referencias_visuales/outliers/
 investigacion/referencias_visuales/ig_videos/
+
+# Caché de Python
+__pycache__/

@@ -2,6 +2,19 @@
 
 El orden lo acordó el fundador: personaje, luego voz, luego psicólogo responsable, luego guiones con retroalimentación, luego piloto, y al final publicación diaria conectada a las cuentas.
 
+## ▶ Etapa actual: piloto del sistema v2 (desde el 11-dic-2026)
+Ver `docs/versiones.md` y `docs/sistema_v2.md`.
+- [x] Investigación de las cuentas constantes (informe 11) y diseño de la v2 con el fundador.
+- [x] Modo collage en el editor (`produccion/collage.py`). Los videos v1 salen idénticos (probado con PSNR).
+- [ ] Generar la biblioteca de poses en Gemini (`personaje/biblioteca_poses/PROMPTS_POSES.md`). El fundador genera y Claude revisa y guarda.
+- [ ] Primer video v2 de prueba (largo) y primer corto. El fundador aprueba el look.
+- [ ] 10–15 videos del piloto (mitad largos y mitad cortos), con métricas en `contenido/metricas_v2.md` a las 48 h y a los 7 días.
+- [ ] Análisis del piloto y versión v3 en `docs/versiones.md`.
+- [ ] Pendientes que siguen abiertos: nombre y cédula del psicólogo; métricas reales de los videos v1 para compararlos.
+
+---
+*Las etapas de abajo son el plan original (v1). Las tareas de personaje y producción que se refieren a "Mechón", SVG o clips quedaron reemplazadas por la v2.*
+
 ## Etapa 1 · Investigación de audiencia ✅
 Entregables: `investigacion/00_SINTESIS.md` + informes 01–07 + `investigacion/datos/`.
 

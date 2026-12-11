@@ -3,6 +3,14 @@
 Cada carpeta contiene `guion.md` (texto para ElevenLabs y publicación), `prompts_gemini.md` (cómo pedir el video a la IA), `edicion.json` (configuración del editor), `assets/` (voz y clips), `render/` (video final) y `publicacion/` (miniatura de YouTube y portada vertical para IG/TikTok; guía en `docs/guia_miniaturas.md`). Textos de publicación y calendario: `PUBLICACION_semana1.md`.
 Para editar: `python3 produccion/editar.py contenido/<carpeta>/edicion.json`
 
+## v2 (desde el 11-dic-2026): formato collage con La Observadora
+Manual: `docs/sistema_v2.md`. Cada carpeta v2 lleva `guion.md` (voz, guion visual y textos para publicar), `edicion.json` con `"modo": "collage"`, `assets/voz.mp3` y `render/`. Las métricas se anotan en `metricas_v2.md`.
+
+| # | Tema | Formato | Gancho | Audio | Video final |
+|---|---|---|---|---|---|
+| — | (pendiente: primero hay que generar la biblioteca de poses) | | | | |
+
+## v1 (nov–dic 2026): clips de Gemini con El Observador
 | # | Tema | Duración | Audio | Clips | Video final |
 |---|---|---|---|---|---|
 | 001 | Ensayan conversaciones en su cabeza (v2) | 27 s | ✅ | ✅ (regadera, espejo, recámara) | ✅ |
@@ -26,7 +34,9 @@ Pendiente general: el nombre y la cédula del psicólogo para las descripciones.
 
 Temas descartados por el fundador: autismo en mujeres (delicado), primera sesión de terapia (no convenció el enfoque), personas que piden perdón por todo.
 
-## Siguiente paso (acordado el 18-nov-2026)
-1. **Terminar el 001:** faltan las escenas E3–E7. Los prompts están en `001_ensayan_conversaciones/prompts_gemini.md` (E1 se puede rehacer con fondo 2D y sin sepia).
-2. Después, los videos **006, 007, 008, 009 y 010**. Los audios ya están en ElevenLabs. Los prompts del 006–008 ya existen; los del 009 y 010 se escriben con los tiempos del audio.
-Cuando el fundador lo pida, se le entregan los prompts completos o los que falten de cada video.
+## Siguiente paso (v2, 11-dic-2026)
+1. El fundador genera la biblioteca de poses en Gemini (`personaje/biblioteca_poses/PROMPTS_POSES.md`). Claude las revisa y las guarda.
+2. Primer video largo v2 y primer corto, para aprobar el look.
+3. Piloto de 10–15 videos con métricas en `metricas_v2.md`.
+
+*Pendientes v1 que siguen disponibles si el fundador los pide: 007 (TDAH) y el guion 4 ("callarte cuando algo te duele", que en v2 conviene rehacer como video largo).*

@@ -4,13 +4,21 @@
 - `referencia_gemini_conceptos_observer.jpg`: hoja de expresiones y poses (pensativo, curioso con lupa, empático, asombrado, confundido, reflexivo con libreta). **Es la referencia canónica.**
 - `referencia_gemini_12_conceptos.jpg`: primera hoja de 12 conceptos. Es el #10.
 
-## Elenco (decisión del fundador, 18-nov-2026)
+## Elenco v2 (decisión del fundador, 11-dic-2026)
 | Personaje | Uso | Referencia |
 |---|---|---|
-| **El Observador** | Personaje por defecto, en **todos** los videos. Se trata como neutro, y cuando una historia lo pide, como hombre | `referencia_gemini_conceptos_observer.jpg` |
-| **La Observadora** | Solo cuando el fundador pida específicamente un personaje mujer (por ejemplo, historias de pareja o familia) | `referencia_gemini_observadora.jpg` |
+| **La Observadora** | **Protagonista** de todos los videos v2 | `referencia_gemini_observadora.jpg` y la biblioteca `personaje/biblioteca_poses/observadora/` |
+| **El Observador** | En escenas de pareja, o cuando el tema pide un personaje hombre | `referencia_gemini_conceptos_observer.jpg` y `personaje/biblioteca_poses/observador/` |
 
-La Observadora tiene el mismo cuerpo y estilo que El Observador (blanco cálido, línea gris suave, ojos de punto separados, cejas cortas), más **pelo corto a la altura del mentón con fleco**, **suéter holgado** y una **bufanda** ocasional.
+> En la v1 (18-nov) era al revés: El Observador era el personaje por defecto. Ver `docs/versiones.md`.
+
+La Observadora tiene el mismo cuerpo y estilo que El Observador (blanco cálido, línea gris suave, ojos de punto separados, cejas cortas). En la v2 es **un poco más neutra, pero femenina**:
+- **bob a la altura del mentón con fleco corto**;
+- **suéter liso color avena** (`#E9DFCF`);
+- **sin pestañas marcadas ni rubor**;
+- sin bufanda.
+
+Ficha para Gemini: `personaje/biblioteca_poses/PROMPTS_POSES.md`.
 **Regla:** comparten proporciones, colores, línea y estilo de cara. Solo cambian el pelo y la ropa.
 
 ## Por qué este personaje
